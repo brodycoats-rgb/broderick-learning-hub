@@ -1,0 +1,189 @@
+{
+ "updated": "2026-12-05T18:15:02.732256+00:00",
+ "markets": [
+  {
+   "id": "^DJI",
+   "name": "Dow",
+   "price": 50760.79,
+   "change": -396.08,
+   "pct": -0.77,
+   "asof": "2026-12-04T21:48:34+00:00"
+  },
+  {
+   "id": "^GSPC",
+   "name": "S&P 500",
+   "price": 7297.07,
+   "change": -108.91,
+   "pct": -1.47,
+   "asof": "2026-12-04T21:45:25+00:00"
+  },
+  {
+   "id": "NG=F",
+   "name": "Natural gas",
+   "price": 3.58,
+   "change": -0.07,
+   "pct": -2.05,
+   "asof": "2026-12-04T21:59:57+00:00"
+  },
+  {
+   "id": "CL=F",
+   "name": "Oil (WTI)",
+   "price": 83.15,
+   "change": -1.21,
+   "pct": -1.43,
+   "asof": "2026-12-04T21:59:58+00:00"
+  }
+ ],
+ "news": {
+  "energy": [
+   {
+    "title": "Trump signed the permitting bill into law. Here\u2019s what\u2019s next.",
+    "link": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
+    "source": "Canary Media",
+    "published": "2026-12-04T17:31:00+00:00"
+   },
+   {
+    "title": "Texas PUC approves El Paso Electric\u2019s $500M gas plant to serve Meta data center",
+    "link": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+    "source": "Utility Dive",
+    "published": "2026-12-04T13:32:04+00:00"
+   },
+   {
+    "title": "The US is bad at building big power lines. That might change.",
+    "link": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
+    "source": "Canary Media",
+    "published": "2026-12-04T08:30:00+00:00"
+   },
+   {
+    "title": "New permitting reform law could boost geothermal power plants",
+    "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+    "source": "Canary Media",
+    "published": "2026-12-03T22:00:00+00:00"
+   },
+   {
+    "title": "What the permitting reform bill could do for renewable energy",
+    "link": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
+    "source": "Utility Dive",
+    "published": "2026-12-03T17:58:59+00:00"
+   },
+   {
+    "title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
+    "link": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+    "source": "Utility Dive",
+    "published": "2026-12-03T15:29:19+00:00"
+   },
+   {
+    "title": "Natural gas generation set summer record as renewables gained market share",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-03T14:00:00+00:00"
+   },
+   {
+    "title": "Nevada relies on neighboring states for its transport fuels",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-02T14:00:00+00:00"
+   }
+  ],
+  "illinois": [
+   {
+    "title": "How a former United Airlines executive built a thriving Chicago tofu brand",
+    "link": "https://chicago.suntimes.com/news/2026/12/05/how-a-former-united-airlines-executive-built-a-thriving-chicago-tofu-brand",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-05T14:00:00+00:00"
+   },
+   {
+    "title": "This tofu byproduct once went to landfills. It's now feeding 750 sheep at an Illinois farm",
+    "link": "https://chicago.suntimes.com/news/2026/12/05/tofu-byproduct-landfills-feeding-750-sheep-illinois-farm",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-05T14:00:00+00:00"
+   },
+   {
+    "title": "Life-changing events and a condolence letter spurred Illinois farmer to go organic",
+    "link": "https://chicago.suntimes.com/news/2026/12/05/life-changing-events-condolence-letter-spurred-illinois-farmer-organic",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-05T14:00:00+00:00"
+   },
+   {
+    "title": "DeSoto man gets life in prison for child\u2019s murder while mother rebuilds hers after brutal attack",
+    "link": "https://capitolnewsillinois.com/news/desoto-man-gets-life-in-prison-for-childs-murder-while-mother-rebuilds-hers-after-brutal-attack/",
+    "source": "Capitol News Illinois",
+    "published": "2026-12-05T00:38:46+00:00"
+   },
+   {
+    "title": "CPS lays off 105 teachers, 26 APs as legislative session ends without more state funds for education",
+    "link": "https://www.wbez.org/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
+    "source": "WBEZ",
+    "published": "2026-12-04T23:20:52.034000+00:00"
+   },
+   {
+    "title": "The Rundown: A debate over dogs in restaurants",
+    "link": "https://www.wbez.org/wbez-newsletter/2026/12/04/the-rundown-a-debate-over-dogs-in-restaurants",
+    "source": "WBEZ",
+    "published": "2026-12-04T21:45:00+00:00"
+   },
+   {
+    "title": "Grant Achatz to close Next restaurant in December 2027",
+    "link": "https://www.wbez.org/food-drink/2026/12/04/grant-achatz-chicago-restaurant-next-alinea-group-close-december-2027",
+    "source": "WBEZ",
+    "published": "2026-12-04T21:19:49.429000+00:00"
+   },
+   {
+    "title": "Home for Good Act, which would assist those leaving prison, stalls in veto session",
+    "link": "https://capitolnewsillinois.com/news/home-for-good-act-which-would-assist-those-leaving-prison-stalls-in-veto-session/",
+    "source": "Capitol News Illinois",
+    "published": "2026-12-04T19:17:17+00:00"
+   }
+  ],
+  "top": [
+   {
+    "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
+    "link": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+    "source": "CBS News",
+    "published": "2026-12-05T18:11:25+00:00"
+   },
+   {
+    "title": "Mangione's lawyers seek 25-year sentence in death of healthcare CEO",
+    "link": "https://www.cbsnews.com/news/luigi-mangione-lawyers-seek-25-year-sentence-memo/",
+    "source": "CBS News",
+    "published": "2026-12-05T17:58:33+00:00"
+   },
+   {
+    "title": "Ella Langley shares her favorite lyrics from Grammy-nominated album \"Dandelion\"",
+    "link": "https://www.cbsnews.com/video/ella-langley-shares-her-favorite-lyrics-from-grammy-nominated-album-dandelion/",
+    "source": "CBS News",
+    "published": "2026-12-05T17:52:43+00:00"
+   },
+   {
+    "title": "Man Utd game goes ahead after fan protest blocked team bus",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T16:38:39+00:00"
+   },
+   {
+    "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+    "source": "NPR",
+    "published": "2026-12-05T14:22:41+00:00"
+   },
+   {
+    "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+    "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T12:57:42+00:00"
+   },
+   {
+    "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+    "source": "NPR",
+    "published": "2026-12-05T12:39:58+00:00"
+   },
+   {
+    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+    "source": "NPR",
+    "published": "2026-12-05T12:00:00+00:00"
+   }
+  ]
+ }
+}
