@@ -1,0 +1,177 @@
+{
+ "updated": "2026-12-12T17:20:59.843703+00:00",
+ "markets": [
+  {
+   "id": "^DJI",
+   "name": "Dow",
+   "price": 48993.88,
+   "change": -154.71,
+   "pct": -0.31,
+   "asof": "2026-12-11T21:40:01+00:00"
+  },
+  {
+   "id": "^GSPC",
+   "name": "S&P 500",
+   "price": 7066.17,
+   "change": 19.6,
+   "pct": 0.28,
+   "asof": "2026-12-11T21:39:52+00:00"
+  },
+  {
+   "id": "NG=F",
+   "name": "Natural gas",
+   "price": 3.97,
+   "change": -0.0,
+   "pct": -0.08,
+   "asof": "2026-12-11T21:59:55+00:00"
+  },
+  {
+   "id": "CL=F",
+   "name": "Oil (WTI)",
+   "price": 77.2,
+   "change": -4.71,
+   "pct": -5.75,
+   "asof": "2026-12-11T21:59:58+00:00"
+  }
+ ],
+ "news": {
+  "energy": [
+   {
+    "title": "Residential solar is down in the US, but a rebound could be coming",
+    "link": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+    "source": "Canary Media",
+    "published": "2026-12-11T17:19:00+00:00"
+   },
+   {
+    "title": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+    "link": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+    "source": "Utility Dive",
+    "published": "2026-12-11T14:07:04+00:00"
+   },
+   {
+    "title": "FERC to flex new transmission powers, but staffing could pose challenge",
+    "link": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
+    "source": "Utility Dive",
+    "published": "2026-12-11T13:44:26+00:00"
+   },
+   {
+    "title": "Virtual power plants may finally take off under new permitting law",
+    "link": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+    "source": "Canary Media",
+    "published": "2026-12-11T08:30:00+00:00"
+   },
+   {
+    "title": "EVs are winning in Europe, thanks to high gas prices",
+    "link": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+    "source": "Canary Media",
+    "published": "2026-12-11T08:30:00+00:00"
+   },
+   {
+    "title": "\u2018The most detailed utility data ever made public\u2019 could level playing field, experts say",
+    "link": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
+    "source": "Utility Dive",
+    "published": "2026-12-10T17:00:00+00:00"
+   },
+   {
+    "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-09T14:00:00+00:00"
+   },
+   {
+    "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-08T14:00:00+00:00"
+   }
+  ],
+  "illinois": [
+   {
+    "title": "What sacrifices or other changes have you made this year to deal with rising costs? Here's what you told us",
+    "link": "https://chicago.suntimes.com/2026/12/12/sacrifices-changes-have-made-this-year-rising-costs-what-you-told-us",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-12T12:00:00+00:00"
+   },
+   {
+    "title": "Triggers for neighborhood crime, violence have nothing to do with race or ethnicity",
+    "link": "https://chicago.suntimes.com/columnists/2026/12/12/south-shore-shooting-violence-south-west-sides-violence-racial-inequity-alden-loury",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-12T12:00:00+00:00"
+   },
+   {
+    "title": "Right-wing media scapegoating Vance",
+    "link": "https://chicago.suntimes.com/columnists/2026/12/12/right-wing-media-trump-vance-maga-midterms-fox-hannity-shapiro-s-e-cupp",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-12T12:00:00+00:00"
+   },
+   {
+    "title": "The Rundown: Obama Center architects win major honor",
+    "link": "https://www.wbez.org/wbez-newsletter/2026/12/11/the-rundown-obama-center-architects-win-major-honor",
+    "source": "WBEZ",
+    "published": "2026-12-11T21:45:35.359000+00:00"
+   },
+   {
+    "title": "At tiny Chicago Hope Academy, the football coach tackles his team\u2019s hardships by forging brotherhood",
+    "link": "https://www.wbez.org/education/2026/12/11/chicago-hope-academy-chris-mallette-high-school-football",
+    "source": "WBEZ",
+    "published": "2026-12-11T11:35:00+00:00"
+   },
+   {
+    "title": "The Rundown: Chicago\u2019s latest snowfall in 140 years",
+    "link": "https://www.wbez.org/wbez-newsletter/2026/12/10/the-rundown-chicagos-latest-snowfall-in-140-years",
+    "source": "WBEZ",
+    "published": "2026-12-10T21:52:17.882000+00:00"
+   }
+  ],
+  "top": [
+   {
+    "title": "This week on \"Sunday Morning\" (Dec. 13)",
+    "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
+    "source": "CBS News",
+    "published": "2026-12-12T17:01:22+00:00"
+   },
+   {
+    "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+    "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+    "source": "CBS News",
+    "published": "2026-12-12T16:45:52+00:00"
+   },
+   {
+    "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+    "link": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+    "source": "CBS News",
+    "published": "2026-12-12T16:34:15+00:00"
+   },
+   {
+    "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+    "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-12T16:06:32+00:00"
+   },
+   {
+    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+    "source": "NPR",
+    "published": "2026-12-12T14:05:15+00:00"
+   },
+   {
+    "title": "Perspective: Let the woman have her lobster salad!",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+    "source": "NPR",
+    "published": "2026-12-12T13:00:00+00:00"
+   },
+   {
+    "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+    "source": "NPR",
+    "published": "2026-12-12T12:40:44+00:00"
+   },
+   {
+    "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+    "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-12T12:37:23+00:00"
+   }
+  ]
+ }
+}
