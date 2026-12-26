@@ -1,0 +1,189 @@
+{
+ "updated": "2026-12-26T16:38:26.806889+00:00",
+ "markets": [
+  {
+   "id": "^DJI",
+   "name": "Dow",
+   "price": 50539.15,
+   "change": 432.69,
+   "pct": 0.86,
+   "asof": "2026-12-24T18:50:51+00:00"
+  },
+  {
+   "id": "^GSPC",
+   "name": "S&P 500",
+   "price": 7430.93,
+   "change": 52.49,
+   "pct": 0.71,
+   "asof": "2026-12-24T18:41:06+00:00"
+  },
+  {
+   "id": "NG=F",
+   "name": "Natural gas",
+   "price": 3.12,
+   "change": -0.42,
+   "pct": -11.8,
+   "asof": "2026-12-24T18:44:59+00:00"
+  },
+  {
+   "id": "CL=F",
+   "name": "Oil (WTI)",
+   "price": 80.93,
+   "change": -0.36,
+   "pct": -0.44,
+   "asof": "2026-12-24T18:44:59+00:00"
+  }
+ ],
+ "news": {
+  "energy": [
+   {
+    "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+    "link": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+    "source": "Utility Dive",
+    "published": "2026-12-24T14:52:44+00:00"
+   },
+   {
+    "title": "Canary Media\u2019s most-read stories of 2026",
+    "link": "https://www.canarymedia.com/articles/most-read-stories-2026",
+    "source": "Canary Media",
+    "published": "2026-12-24T08:30:00+00:00"
+   },
+   {
+    "title": "My year-end gratitude list for California\u2019s clean energy wins",
+    "link": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
+    "source": "Canary Media",
+    "published": "2026-12-23T18:00:00+00:00"
+   },
+   {
+    "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+    "link": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+    "source": "Utility Dive",
+    "published": "2026-12-23T16:01:45+00:00"
+   },
+   {
+    "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+    "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+    "source": "Utility Dive",
+    "published": "2026-12-23T15:34:13+00:00"
+   },
+   {
+    "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+    "link": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
+    "source": "Canary Media",
+    "published": "2026-12-23T08:30:00+00:00"
+   },
+   {
+    "title": "EU natural gas storage levels are the lowest since 2012",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-21T14:00:00+00:00"
+   },
+   {
+    "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-18T14:00:00+00:00"
+   }
+  ],
+  "illinois": [
+   {
+    "title": "Are we smart enough for ex-Sky-turned-Liberty coach James Wade?",
+    "link": "https://chicago.suntimes.com/chicago-sky/2026/12/26/are-we-smart-enough-for-ex-sky-turned-liberty-coach-james-wade",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-26T15:03:33.010000+00:00"
+   },
+   {
+    "title": "Michael O'Brien's holiday tournament notebook for Dec. 26, 2026",
+    "link": "https://chicago.suntimes.com/high-school-basketball/2026/12/26/michael-obriens-holiday-tournament-notebook-for-dec-26-2026",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-26T14:28:38.506000+00:00"
+   },
+   {
+    "title": "Hard times for UIC's Hard Scrabble Sky pavilion",
+    "link": "https://chicago.suntimes.com/architecture-design/2026/12/26/hard-times-uic-hard-scrabble-sky-turrell-pavilion",
+    "source": "Chicago Sun-Times",
+    "published": "2026-12-26T12:00:00+00:00"
+   },
+   {
+    "title": "With buses, brats and beers, these Bears fans take tailgating to the next level",
+    "link": "https://www.wbez.org/sports/2026/12/25/tailgating-bus-third-and-short-soldier-field-south-lot-holiday-touchdown",
+    "source": "WBEZ",
+    "published": "2026-12-25T11:34:00+00:00"
+   },
+   {
+    "title": "The Rundown: Fighting to bring back Marshall Field\u2019s",
+    "link": "https://www.wbez.org/wbez-newsletter/2026/12/24/the-rundown-fighting-to-bring-back-marshall-fields",
+    "source": "WBEZ",
+    "published": "2026-12-24T21:45:00+00:00"
+   },
+   {
+    "title": "Saving Riverlore: Southern Illinois couple restore landmark Victorian mansion, just in time for the holidays",
+    "link": "https://capitolnewsillinois.com/news/saving-riverlore-southern-illinois-couple-restore-landmark-victorian-mansion-just-in-time-for-the-holidays/",
+    "source": "Capitol News Illinois",
+    "published": "2026-12-24T13:00:40+00:00"
+   },
+   {
+    "title": "Covering mayoral visit with Pope Leo XIV combined pomp, dizzying Vatican logistics and Rome\u2019s best java",
+    "link": "https://www.wbez.org/year-in-review/2026/12/24/pope-leo-xiv-mayor-brandon-johnson-vatican-visit-papal-audience-rome-reporting",
+    "source": "WBEZ",
+    "published": "2026-12-24T11:35:00+00:00"
+   },
+   {
+    "title": "Durbin returns to Illinois \u2018as a citizen\u2019 after 44 years in federal office",
+    "link": "https://capitolnewsillinois.com/news/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office/",
+    "source": "Capitol News Illinois",
+    "published": "2026-12-23T13:00:51+00:00"
+   }
+  ],
+  "top": [
+   {
+    "title": "Exclusive discounts from CBS Mornings Deals",
+    "link": "https://www.cbsnews.com/video/cbs-mornings-deals-122626/",
+    "source": "CBS News",
+    "published": "2026-12-26T16:24:53+00:00"
+   },
+   {
+    "title": "Hospital food has an unsavory reputation. Chefs at this children's hospital want to change that.",
+    "link": "https://www.cbsnews.com/video/hospital-food-has-an-unsavory-reputation-chefs-at-this-childrens-hospital-want-to-change-that/",
+    "source": "CBS News",
+    "published": "2026-12-26T16:21:17+00:00"
+   },
+   {
+    "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+    "link": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+    "source": "CBS News",
+    "published": "2026-12-26T16:20:44+00:00"
+   },
+   {
+    "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+    "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T16:14:45+00:00"
+   },
+   {
+    "title": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+    "source": "NPR",
+    "published": "2026-12-26T15:10:21+00:00"
+   },
+   {
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T13:50:26+00:00"
+   },
+   {
+    "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+    "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T13:35:20+00:00"
+   },
+   {
+    "title": "Perspective: Another year, another chat with the man in the big red suit",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+    "source": "NPR",
+    "published": "2026-12-26T13:00:00+00:00"
+   }
+  ]
+ }
+}
