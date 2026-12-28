@@ -42,7 +42,7 @@ input[type=search],input[type=text],input[type=url],textarea{width:100%;min-heig
 /* today */
 .today{position:relative;overflow:hidden;border-block:1px solid var(--line);min-height:calc(100vh - 8.5rem);min-height:clamp(41rem,calc(100svh - 8.5rem),60rem);display:flex}
 .in{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;justify-content:space-between;gap:2rem;padding-top:clamp(1.75rem,5vh,3.5rem);padding-bottom:2rem}
-.big{font:700 clamp(2.4rem,6.2vw,5.4rem)/1.04 var(--disp);letter-spacing:-.02em}.big span{display:inline-block;margin-right:.24em}
+.big{font:700 clamp(2.4rem,6.2vw,5.4rem)/1.04 var(--disp);letter-spacing:-.02em}.big a{display:inline-block;margin-right:.24em;text-decoration:underline;text-decoration-thickness:.035em;text-decoration-color:var(--edge);text-underline-offset:.1em}#lb,#sh{scroll-margin-top:1.5rem}.big a:hover,.big a:focus-visible{text-decoration-thickness:.07em;text-decoration-color:var(--accent);text-underline-offset:.1em}.shelf h4{font:700 1.125rem/1.3 var(--body);color:var(--mute);margin:1.7rem 0 .5rem}
 .ask{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.6rem 1.75rem 1.5rem;display:flex;flex-direction:column;gap:.85rem;width:min(100%,41rem)}
 .ask h2{font-size:1.125rem;font-family:var(--body);font-weight:700}
 .wire{height:4px;background:var(--edge);position:relative;border-radius:4px;margin-top:clamp(1rem,2.6vh,1.75rem)}
@@ -100,7 +100,7 @@ footer.wrap{margin-top:3.5rem;padding-top:1.5rem;padding-bottom:3rem;color:var(-
 .ckey{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;margin-top:.7rem;color:var(--mute)}.ckey span{display:inline-flex;align-items:center;gap:.5rem}.ckey .s{width:20px;height:20px;border-radius:5px;background:var(--soft);border:1px solid var(--line)}
 .agenda li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:.1rem 1rem;border-top:1px solid var(--line);padding:.7rem 0}.agenda li:last-child{border-bottom:1px solid var(--line)}.agenda a{font-weight:700}.agenda .w{font-weight:700}.agenda .w small{display:block;font-weight:400;font-size:1rem;color:var(--mute)}.agenda p{max-width:58ch}.agenda .kind{display:inline-flex;align-items:center;gap:.45rem;color:var(--mute);font-size:1rem}.agenda .kind i{display:block;height:7px;width:15px;border-radius:2px;background:var(--accent)}.agenda .kind i.leg{width:7px;border-radius:50%;background:var(--focus)}.agenda li.gone{color:var(--mute)}.agenda li.tight{padding:.55rem 0}.agenda .tight a{display:inline-block;position:relative;padding-left:1.5rem;text-indent:0}.agenda .tight a i{position:absolute;left:0;top:.6em;height:7px;width:15px;border-radius:2px;background:var(--accent)}.agenda .tight a i.leg{width:7px;left:4px;border-radius:50%;background:var(--focus)}.cf{color:var(--accent);margin-left:.4rem}#cu .link{text-align:left;padding:0}
 @media (max-width:56rem){.cal{grid-template-columns:minmax(0,1fr);gap:1.5rem}.cal>div:first-child{max-width:26rem}}@media (max-width:30rem){.agenda li{grid-template-columns:minmax(0,1fr)}.agenda .w small{display:inline;margin-left:.5rem}}
-@media (max-width:56rem){.top{grid-template-columns:1fr auto}.find{grid-column:1/-1;order:3}.today{min-height:calc(100svh - 11rem)}.ask{padding:1.25rem}.big span{display:block}.two,.lib{grid-template-columns:minmax(0,1fr);gap:1.75rem}.news{grid-template-columns:1fr}.rows li{grid-template-columns:minmax(0,1fr) auto}.rows .m{grid-row:2;grid-column:1}.rows .pin{grid-row:1;grid-column:2}}
+@media (max-width:56rem){.top{grid-template-columns:1fr auto}.find{grid-column:1/-1;order:3}.today{min-height:calc(100svh - 11rem)}.ask{padding:1.25rem}.big a{display:block}.two,.lib{grid-template-columns:minmax(0,1fr);gap:1.75rem}.news{grid-template-columns:1fr}.rows li{grid-template-columns:minmax(0,1fr) auto}.rows .m{grid-row:2;grid-column:1}.rows .pin{grid-row:1;grid-column:2}}
 @media (max-width:26rem){.seg button{padding:0 .7rem;font-size:1rem}.brand{font-size:1rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (forced-colors:active){.seg button[aria-pressed=true],.nav button[aria-current]{outline:2px solid}}
@@ -125,7 +125,7 @@ footer.wrap{margin-top:3.5rem;padding-top:1.5rem;padding-bottom:3rem;color:var(-
  <section class="today" aria-labelledby="hi">
   <div class="view" aria-hidden="true"><video id="v1" muted playsinline preload="none" tabindex="-1"></video><video id="v2" muted playsinline preload="none" tabindex="-1"></video></div>
   <div class="wrap in">
-   <div><p class="big"><span>Learn it.</span><span>Rehearse it.</span><span>Use it.</span></p><div class="wire" aria-hidden="true"><i id="wire"></i><b></b></div></div>
+   <div><p class="big"><a href="#learn">Learn it.</a><a href="#rehearse">Rehearse it.</a><a href="#use">Use it.</a></p><div class="wire" aria-hidden="true"><i id="wire"></i><b></b></div></div>
    <div class="foot"><div class="ask">
     <h2 id="hi">Good morning, Rick</h2>
     <p class="mute" id="count"></p>
@@ -147,7 +147,7 @@ footer.wrap{margin-top:3.5rem;padding-top:1.5rem;padding-bottom:3rem;color:var(-
    <section aria-labelledby="bk"><div class="head"><h2 id="bk">Pick up where you left off</h2></div><ul class="rows" id="recent"></ul><p class="mute" id="rn">Pages you open will show up here, newest first. <span id="sug"></span></p></section>
   </div>
   <section class="sec" aria-labelledby="lb">
-   <div class="head"><h2 id="lb">Library</h2><div class="seg" role="group" aria-label="Arrange the library"><button type="button" data-v="topic" aria-pressed="true">By topic</button><button type="button" data-v="time" aria-pressed="false">By time I have</button><button type="button" data-v="az" aria-pressed="false">A to Z</button></div></div>
+   <div class="head"><h2 id="lb">Library</h2><div class="seg" role="group" aria-label="Arrange the library"><button type="button" data-v="topic" aria-pressed="true">By topic</button><button type="button" data-v="purpose" aria-pressed="false">By purpose</button><button type="button" data-v="time" aria-pressed="false">By time I have</button><button type="button" data-v="az" aria-pressed="false">A to Z</button></div></div>
    <div class="lib" id="lib"><nav class="nav" id="nav" aria-label="Library topics"></nav><div class="shelf" id="shelf"></div></div>
   </section>
   <section class="sec" aria-labelledby="ad">
@@ -196,13 +196,22 @@ function recent(){var r=get('recent',[]).filter(function(x){return P[x.u]}).slic
  $('rn').hidden=r.length>0;if(!r.length){$('sug').textContent='A good first one is ';var a=el('a',null,'the Grid Plan in a few minutes');a.href='grid-plan.html';a.onclick=function(){opened(P['grid-plan.html'])};$('sug').appendChild(a);$('sug').appendChild(document.createTextNode('.'))}}
 /* library */
 var view=get('view','topic'),cur=get('shelf','grid');if(!shelves.some(function(s){return s.id===cur}))cur='grid';
+var GOAL=[['learn','Learn it','Guides, briefings and reference pages to read at your own pace.'],['rehearse','Rehearse it','Quizzes, scripts and models to practice with before the room fills up.'],['use','Use it','Dashboards and working pages for the week in front of you.']],goal=get('goal','learn');if(!GOAL.some(function(g){return g[0]===goal}))goal='learn';
+var RE=['think-speak-lab.html','comed-interview-study-book.html','comed-interview-notebook.html','grid-plan.html','illinois-irp-workshop-2026.html','illinois-battery-storage-primer.html','future-of-gas.html','koehler-lunch-briefing.html','primer.html','primer-quiz.html','primer-tools.html'],US=['gr-dashboard.html','rtc-dashboard.html','rtc-dashboard-2026.html','master-bills.html','master-bills-2026.html','chief-of-staff.html','reports.html','templates.html','notes.html','initiatives.html'];
+function aim(p){return RE.indexOf(p.u)>-1?'rehearse':US.indexOf(p.u)>-1||p.own?'use':'learn'}
+function jump(){var h=$('sh');h.focus({preventScroll:true});(innerWidth<900?h:$('lb')).scrollIntoView({block:'start'})}
+function goGoal(){var g=location.hash.slice(1);if(!GOAL.some(function(x){return x[0]===g}))return;if($('home').hidden){$('s').value='';search()}goal=g;view='purpose';set('goal',g);set('view',view);library();jump()}
+document.querySelectorAll('.big a').forEach(function(a){a.onclick=function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));goGoal()}});addEventListener('hashchange',goGoal);
 function library(){
  document.querySelectorAll('.seg [data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===view)});
- var n=$('nav'),s=$('shelf');n.textContent='';s.textContent='';n.hidden=view!=='topic';$('lib').classList.toggle('one',view!=='topic');
+ var n=$('nav'),s=$('shelf');n.textContent='';s.textContent='';var nv=view==='topic'||view==='purpose';n.hidden=!nv;$('lib').classList.toggle('one',!nv);
  function list(a,o){var u=el('ul','rows');fill(u,a,o);s.appendChild(u)}
  if(view==='topic'){
   D.shelves.forEach(function(g){n.appendChild(el('h3',null,{Work:'Work',Growth:'Growing',Working:'Every week'}[g.g]));g.items.forEach(function(x){var b=btn('','',function(){cur=x.id;set('shelf',cur);library();var h=$('sh');h.focus({preventScroll:true});if(innerWidth<900)h.scrollIntoView({block:'start'})});b.className='';b.appendChild(el('span',null,x.t));var c=el('span','n',pages(x).length);c.appendChild(el('span','sr',' pages'));b.appendChild(c);if(x.id===cur)b.setAttribute('aria-current','true');n.appendChild(b)})});
   var x=shelves.filter(function(x){return x.id===cur})[0],h=el('h3',null,x.t);h.id='sh';h.tabIndex=-1;s.appendChild(h);s.appendChild(el('p',null,x.d));list(pages(x),{start:1});
+ }else if(view==='purpose'){
+  GOAL.forEach(function(g){var b=btn('','',function(){goal=g[0];set('goal',goal);library();jump()});b.className='';b.appendChild(el('span',null,g[1]));b.appendChild(el('span','n',String(every().filter(function(p){return aim(p)===g[0]}).length)));if(goal===g[0])b.setAttribute('aria-current','true');n.appendChild(b)});
+  var G=GOAL.filter(function(g){return g[0]===goal})[0],h2=el('h3',null,G[1]);h2.id='sh';h2.tabIndex=-1;s.appendChild(h2);s.appendChild(el('p',null,G[2]));(goal==='use'?shelves.slice().reverse():shelves).forEach(function(x){var a=pages(x).filter(function(p){return aim(p)===goal});if(a.length){s.appendChild(el('h4',null,x.t));list(a)}});
  }else if(view==='time'){
   [['Five minutes or less',0,5],['About 15 minutes',6,15],['About half an hour',16,30],['A longer sitting',31,999]].forEach(function(t){var a=every().filter(function(p){return !p.own&&p.m>t[1]-(t[1]?1:0)&&p.m<=t[2]}).sort(function(a,b){return a.m-b.m});if(a.length){s.appendChild(el('h3',null,t[0])).style.margin='1.6rem 0 .6rem';list(a)}});
  }else list(every().sort(function(a,b){return a.t.localeCompare(b.t)}));
@@ -303,7 +312,7 @@ function news(){fetch('https://raw.githubusercontent.com/brodycoats-rgb/broderic
  var n=$('news');n.textContent='';[['energy','Energy'],['illinois','Illinois'],['top','Top news']].forEach(function(g){var b=el('div'),o=el('ol');b.appendChild(el('h3',null,g[1]));((j.news||{})[g[0]]||[]).filter(function(i){return /^https?:\/\//i.test(i.link||'')}).slice(0,4).forEach(function(i){var li=el('li'),a=el('a',null,i.title);a.href=i.link;li.appendChild(a);li.appendChild(el('span',null,i.source));o.appendChild(li)});b.appendChild(o);n.appendChild(b)});
 }).catch(function(){$('quotes').textContent='Markets and headlines did not load. Refresh the page to try again.'})}
 var h=new Date().getHours();$('hi').textContent='Good '+(h<12?'morning':h<17?'afternoon':'evening')+', Rick';
-desk();recent();library();card();mine();video();news();
+desk();recent();library();card();mine();video();news();goGoal();
 addEventListener('pageshow',function(e){if(e.persisted)recent()});
 })();
 </script>
