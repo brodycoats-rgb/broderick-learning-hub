@@ -200,8 +200,10 @@ var GOAL=[['learn','Learn it','Guides, briefings and reference pages to read at 
 var RE=['think-speak-lab.html','comed-interview-study-book.html','comed-interview-notebook.html','grid-plan.html','illinois-irp-workshop-2026.html','illinois-battery-storage-primer.html','future-of-gas.html','koehler-lunch-briefing.html','primer.html','primer-quiz.html','primer-tools.html'],US=['gr-dashboard.html','rtc-dashboard.html','rtc-dashboard-2026.html','master-bills.html','master-bills-2026.html','chief-of-staff.html','reports.html','templates.html','notes.html','initiatives.html'];
 function aim(p){return RE.indexOf(p.u)>-1?'rehearse':US.indexOf(p.u)>-1||p.own?'use':'learn'}
 function jump(){var h=$('sh');h.focus({preventScroll:true});(innerWidth<900?h:$('lb')).scrollIntoView({block:'start'})}
-function goGoal(){var g=location.hash.slice(1);if(!GOAL.some(function(x){return x[0]===g}))return;if($('home').hidden){$('s').value='';search()}goal=g;view='purpose';set('goal',g);set('view',view);library();jump()}
-document.querySelectorAll('.big a').forEach(function(a){a.onclick=function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));goGoal()}});addEventListener('hashchange',goGoal);
+function pick(g,move){if(!GOAL.some(function(x){return x[0]===g}))return;if($('home').hidden){$('s').value='';search()}goal=g;view='purpose';set('goal',g);set('view',view);library();if(move)jump()}
+/* an address ending in #learn sets the library but the page still opens at the top, on the pictures */
+function goGoal(){var g=location.hash.slice(1);if(!GOAL.some(function(x){return x[0]===g}))return;pick(g,false);history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0)}
+document.querySelectorAll('.big a').forEach(function(a){a.onclick=function(e){e.preventDefault();pick(a.getAttribute('href').slice(1),true)}});addEventListener('hashchange',goGoal);
 function library(){
  document.querySelectorAll('.seg [data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===view)});
  var n=$('nav'),s=$('shelf');n.textContent='';s.textContent='';var nv=view==='topic'||view==='purpose';n.hidden=!nv;$('lib').classList.toggle('one',!nv);
@@ -297,14 +299,23 @@ document.addEventListener('click',function(e){if(!$('disp').contains(e.target))p
 $('disp').addEventListener('focusout',function(e){if(e.relatedTarget&&!$('disp').contains(e.relatedTarget))pop(false)});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){var w=dark();hubLook();if(dark()!==w)video()});
 /* large background scene, slowed down, with long cross-fades */
-var V=[$('v1'),$('v2')],f=0,clip=0,tick=0,CL={day:['hero-day','hero-lakefront'],night:['hero-sunset','hero-night']},play=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+var V=[$('v1'),$('v2')],f=0,clip=0,tick=0,CL={day:['hero-day','hero-lakefront','hero-river'],night:['hero-sunset','hero-timelapse','hero-night']},play=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 try{var sm=localStorage.getItem('hub-motion');if(sm)play=sm==='on'}catch(e){}
-function go(v){v.playbackRate=.7;var p=v.play();if(p&&p.catch)p.catch(function(){})}
-function put(v,name){v.poster=name==='hero-lakefront'?'':name+'.jpg';v.src=name+'.mp4';v.defaultPlaybackRate=.7;v.load()}
-function mot(){$('mo').textContent=play?'Pause motion':'Play motion';R.classList.toggle('still',!play);if(play)go(V[f]);else V.forEach(function(v){v.pause()})}
-function video(){clip=0;tick=0;V.forEach(function(v){v.classList.remove('on')});put(V[f],CL[dark()?'night':'day'][0]);V[f].classList.add('on');mot()}
-V.forEach(function(v,i){v.onended=function(){if(i!==f)return;var list=CL[dark()?'night':'day'];if(list[clip]==='hero-night'&&++tick<3){v.currentTime=0;go(v);return}tick=0;clip=(clip+1)%list.length;var n=V[1-i];put(n,list[clip]);n.oncanplay=function(){n.oncanplay=null;if(!play)return;f=1-i;go(n);n.classList.add('on');v.classList.remove('on')}}});
-$('mo').onclick=function(){play=!play;try{localStorage.setItem('hub-motion',play?'on':'off')}catch(e){}mot()};
+var held=false,wait=0,N=0;
+function face(){$('mo').textContent=play&&!held?'Pause motion':'Play motion';R.classList.toggle('still',!play)}
+/* some browsers hold a video until the first tap, so try again then */
+function go(v){v.muted=true;v.playbackRate=.7;var p=v.play();if(p&&p.then)p.then(function(){if(held){held=false;face()}},function(e){if(e&&e.name==='NotAllowedError'){held=true;face()}})}
+function put(v,name){v.poster=name==='hero-lakefront'||name==='hero-timelapse'?'':name+'.jpg';v.src=name+'.mp4';v.defaultPlaybackRate=.7;v.load()}
+function mot(){face();if(play)go(V[f]);else V.forEach(function(v){v.pause()})}
+function video(){N++;clearTimeout(wait);clip=0;tick=0;V.forEach(function(v){v.classList.remove('on');v.onplaying=null});put(V[f],CL[dark()?'night':'day'][0]);V[f].classList.add('on');mot()}
+/* move to the next scene once it is really playing, or replay this one if it will not start */
+function turn(i){if(i!==f||!play)return;var v=V[i],list=CL[dark()?'night':'day'],me=N;if(list[clip]==='hero-night'&&++tick<3){v.currentTime=0;go(v);return}tick=0;var k=(clip+1)%list.length,n=V[1-i];clearTimeout(wait);
+ n.onplaying=function(){n.onplaying=null;clearTimeout(wait);if(me!==N||!play){n.pause();return}clip=k;f=1-i;n.classList.add('on');v.classList.remove('on')};
+ wait=setTimeout(function(){if(me!==N)return;n.onplaying=null;n.pause();v.currentTime=0;if(play)go(v)},6000);put(n,list[k]);go(n)}
+V.forEach(function(v,i){v.muted=true;v.onended=function(){turn(i)}});
+function wake(){if(play&&!document.hidden&&V[f].paused&&!V[f].ended)go(V[f])}
+document.addEventListener('visibilitychange',wake);addEventListener('pageshow',wake);addEventListener('focus',wake);document.addEventListener('pointerup',function(e){if(held&&e.target!==$('mo'))wake()});
+$('mo').onclick=function(){if(held&&play){go(V[f]);return}play=!play;try{localStorage.setItem('hub-motion',play?'on':'off')}catch(e){}mot()};
 /* markets and news */
 function news(){fetch('https://raw.githubusercontent.com/brodycoats-rgb/broderick-learning-hub/data/news.json?t='+Math.floor(Date.now()/3e5)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
  var q=$('quotes');q.textContent='';(j.markets||[]).forEach(function(m){var s=el('span');s.appendChild(el('b',null,m.name+' '));s.appendChild(document.createTextNode(Number(m.price).toLocaleString('en-US',{maximumFractionDigits:2})+' '));s.appendChild(el('span',m.change<0?'down':'up',(m.change<0?'down ':'up ')+Math.abs(m.pct).toFixed(2)+'%'));q.appendChild(s)});
