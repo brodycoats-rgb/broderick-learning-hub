@@ -290,8 +290,9 @@ var MONTHS=["January","February","March","April","May","June","July","August","S
 var MON3=MONTHS.map(function(m){return m.slice(0,3)});
 var STANCE_LABEL={Oppose:"Oppose",Support:"Support",Neutral:"Neutral / watch",Open:"No position yet"};
 var STANCE_ORDER={Oppose:0,Support:1,Open:2,Neutral:3};
-var STAGE_LABEL={floor:"Floor calendar",hearing:"Hearing noticed",deadline:"Committee deadline set",referred:"Awaiting committee",none:"No action recorded"};
-var MOM={floor:4,hearing:3,deadline:2,referred:1,none:0};
+var STAGE_LABEL={floor:"Floor calendar",hearing:"Hearing noticed",deadline:"Committee deadline set",referred:"Awaiting committee",none:"No action recorded",law:"Signed into law"};
+var LAW={SB2886:{signed:"Jul 24, 2026",eff:"Jan 1, 2027",pa:"Public Act 104-0642",note:"Signed by the Governor. Takes effect January 1, 2027."}};
+var MOM={law:0,floor:4,hearing:3,deadline:2,referred:1,none:0};
 var TODAY=new Date();
 
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -366,8 +367,8 @@ function compute(rows){
     b.last=(r.last||"").replace(/\s+/g," ").trim(); b.hearing=(r.hearing||"").replace(/\s+/g," ").trim();
     b.tag=tagOf(r.tags); b.stance=groupOf(b.tag);
     b.industry=cleanIndustry(r.industry); b.industryRaw=(r.industry||"").trim();
-    var st=stageOf(b.last,b.hearing); b.stageKey=st.key; b.stage=st.label;
-    b.momentum=b.stageKey==="floor"?4:(b.hearing?3:MOM[b.stageKey]);
+    var st=stageOf(b.last,b.hearing); b.stageKey=st.key; b.stage=st.label; if(LAW[b.bill]){b.stageKey="law";b.stage="Signed into law";b.law=LAW[b.bill]}
+    b.momentum=b.law?0:(b.stageKey==="floor"?4:(b.hearing?3:MOM[b.stageKey]));
     b.chamber=/^H/i.test(b.bill)?"House":"Senate";
     if(!b._party && partyBy[b._name]){b._party=partyBy[b._name]; b._partyFilled=true}
     b.hasSME=!!b.sme;
@@ -380,6 +381,7 @@ function compute(rows){
     }
     b.flags=[];
     if(b.stageKey==="floor") b.flags.push(["Floor calendar","key"]);
+    if(b.law) b.flags.push(["Signed into law","key"]);
     if(b.hearing) b.flags.push(["Hearing noticed","key"]);
     if(b.stance==="Open") b.flags.push(["No position","warn"]);
     if(!b.hasSME) b.flags.push(["No SME feedback","warn"]);
@@ -410,7 +412,7 @@ function weekEnding(name){
   return MON3[+m[1]-1]+" "+(+m[2])+", 20"+m[3];
 }
 function stat(bs){
-  var o={total:bs.length,Oppose:0,Support:0,Neutral:0,Open:0,pending:0,untagged:0,noSME:0,movers:0,moversOpen:0,moversNoSME:0,floor:0,hearing:0,deadline:0,referred:0,none:0,house:0,senate:0,houseRules:0,senateAssign:0,rereferred:0,drift:[],floorBills:[],D:0,R:0,I:0,Q:0};
+  var o={total:bs.length,Oppose:0,Support:0,Neutral:0,Open:0,pending:0,untagged:0,noSME:0,movers:0,moversOpen:0,moversNoSME:0,law:0,floor:0,hearing:0,deadline:0,referred:0,none:0,house:0,senate:0,houseRules:0,senateAssign:0,rereferred:0,drift:[],floorBills:[],D:0,R:0,I:0,Q:0};
   bs.forEach(function(b){
     o[b.stance]++; if(b.tag==="Pending")o.pending++; if(b.tag==="Untagged")o.untagged++;
     if(!b.hasSME)o.noSME++;
@@ -526,6 +528,7 @@ function renderPipeline(S){
     {k:"deadline",cls:"s2",n:S.deadline,note:"Committee deadline set"+(withHearing?"; "+withHearing+" also have a hearing noticed":"")},
     {k:"referred",cls:"s1",n:S.referred,note:"House Rules "+S.houseRules+" · Senate Assignments "+S.senateAssign}
   ];
+  if(S.law) defs.unshift({k:"law",cls:"s4",n:S.law,note:"Governor signed it. Statuses of other bills come from the tracker as last updated."});
   if(S.none) defs.push({k:"none",cls:"s1",n:S.none,note:"No Last Action or hearing on file"});
   var max=Math.max.apply(null,defs.map(function(d){return d.n}))||1;
   var h=defs.map(function(d){
@@ -620,7 +623,7 @@ function renderFilters(){
   var h='<input id="f-q" type="search" placeholder="Search bill, title, sponsor, feedback" value="'+esc(F.q)+'" aria-label="Search bills">'+
    '<select id="f-stance" aria-label="Stance">'+opt("","All stances",F.stance)+["Oppose","Support","Neutral","Open"].map(function(k){return opt(k,STANCE_LABEL[k],F.stance)}).join("")+'</select>'+
    '<select id="f-industry" aria-label="Industry">'+opt("","All industries",F.industry)+inds.map(function(k){return opt(k,k,F.industry)}).join("")+'</select>'+
-   '<select id="f-stage" aria-label="Stage">'+opt("","All stages",F.stage)+["floor","hearing","deadline","referred","none"].map(function(k){return opt(k,STAGE_LABEL[k],F.stage)}).join("")+'</select>'+
+   '<select id="f-stage" aria-label="Stage">'+opt("","All stages",F.stage)+["law","floor","hearing","deadline","referred","none"].map(function(k){return opt(k,STAGE_LABEL[k],F.stage)}).join("")+'</select>'+
    '<select id="f-chamber" aria-label="Chamber">'+opt("","Both chambers",F.chamber)+opt("House","House",F.chamber)+opt("Senate","Senate",F.chamber)+'</select>'+
    '<select id="f-flag" aria-label="Flags">'+opt("","Any flag",F.flag)+opt("noSME","No SME feedback",F.flag)+opt("drift","Tag vs SME text",F.flag)+opt("hearing","Hearing noticed",F.flag)+'</select>'+
    '<span class="count" id="count"></span>'+
@@ -693,7 +696,7 @@ function openBill(id){
   var b=bills.filter(function(x){return x.bill===id})[0]; if(!b) return;
   var txt=function(s,empty){return s?'<div class="txt">'+esc(s)+'</div>':'<div class="empty">'+empty+'</div>'};
   var h='<div class="scrim" data-act="close"></div><aside class="drawer" role="dialog" aria-modal="true" aria-label="'+esc(b.bill)+'"><header><div><div class="eyebrow">'+esc(b.bill)+' · '+esc(b.industry)+'</div><h3>'+esc(b.title)+'</h3><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">'+chipStance(b)+'<span class="chip">'+esc(b.stage)+'</span>'+flagChips(b)+'</div></div><button class="btn small" data-act="close" id="closeBtn">Close</button></header><div class="body">'+
-   '<dl class="meta"><dt>Sponsor</dt><dd class="spons-dd">'+avatar(b._name,b._party,44)+'<span>'+esc(b._name)+(b._party?' ('+b._party+')':'')+'</span></dd><dt>Last action</dt><dd>'+esc(b.last||"None on file")+'</dd><dt>Hearing</dt><dd>'+esc(b.hearing||"None scheduled")+'</dd><dt>Tracker tags</dt><dd>'+esc(b.tags||"None")+'</dd></dl>'+
+   (b.law?'<div class="note-box"><b>Signed into law '+esc(b.law.signed)+'.</b> '+esc(b.law.note)+' '+esc(b.law.pa)+'. The tracker last action below is older.</div>':'')+'<dl class="meta"><dt>Sponsor</dt><dd class="spons-dd">'+avatar(b._name,b._party,44)+'<span>'+esc(b._name)+(b._party?' ('+b._party+')':'')+'</span></dd><dt>Last action</dt><dd>'+esc(b.last||"None on file")+'</dd><dt>Hearing</dt><dd>'+esc(b.hearing||"None scheduled")+'</dd><dt>Tracker tags</dt><dd>'+esc(b.tags||"None")+'</dd></dl>'+
    (b.drift?'<div class="note-box">The SME feedback reads <b>'+esc(b.lean)+'</b>, but the tracker tag is <b>'+esc(b.tag)+'</b>. Confirm which is current.</div>':'')+
    '<div><h4>SME feedback</h4>'+txt(b.sme,"No SME feedback on file.")+'</div>'+
    '<div><h4>GR position considerations</h4>'+txt(b.gr,"None recorded.")+'</div>'+

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faith and Reading | Broderick Learning Hub</title>
+<script>(function(){var r=document.documentElement;function g(k){try{return localStorage.getItem('hub-'+k)}catch(e){return null}}
+window.hubLook=function(){var l=(g('look')||'').replace(/"/g,''),h=g('theme');if(!l)l=h==='light'?'mist':h==='dark'?'lake':'auto';r.setAttribute('data-look',l==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'lake':'mist'):l);return l};hubLook();var s=g('size');if(s)r.style.fontSize=s+'%'})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">
+<style>
+[data-look=mist],:root{--bg:#EDF2F4;--panel:#F9FBFC;--ink:#1D2B36;--mute:#4B5D6B;--line:#CEDAE0;--edge:#6B7F8D;--accent:#A6491A;--soft:#DFE8EC;--focus:#1F5FA8;--up:#1C6B45;--down:#A03A30;--rgb:237,242,244;color-scheme:light}
+[data-look=sage]{--bg:#EDF1E8;--panel:#F9FAF5;--ink:#25302A;--mute:#4F5E4E;--line:#D0DAC8;--edge:#6C7B69;--accent:#93490F;--soft:#DEE7D6;--focus:#2B5F8C;--up:#23683F;--down:#9C3B2E;--rgb:237,241,232;color-scheme:light}
+[data-look=lake]{--bg:#14202B;--panel:#1C2B38;--ink:#E3EAEF;--mute:#A9B9C5;--line:#30424F;--edge:#8397A6;--accent:#F0AE7C;--soft:#263947;--focus:#9CC4F0;--up:#86D3A6;--down:#F2A79C;--rgb:20,32,43;color-scheme:dark}
+[data-look=lamp]{--bg:#231F1C;--panel:#2D2824;--ink:#ECE4DA;--mute:#BFB2A3;--line:#453D36;--edge:#9A8B7A;--accent:#E9B27A;--soft:#3A332D;--focus:#A9C8EC;--up:#A5CF9B;--down:#EDA893;--rgb:35,31,28;color-scheme:dark}
+:root{--disp:"Bricolage Grotesque","Avenir Next",Arial,sans-serif;--body:"Atkinson Hyperlegible","Avenir Next",system-ui,Arial,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.55 var(--body)}
+.wrap{max-width:76rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--disp);line-height:1.15;text-wrap:balance}
+h2{font-size:1.75rem;font-weight:700}h3{font-size:1.2rem;font-weight:700}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:var(--bg);padding:.75rem 1rem;z-index:9;font-weight:700}.skip:focus{top:1rem}
+button,input,textarea,select{font:inherit;color:inherit}
+.btn{min-height:44px;padding:.45rem 1.05rem;border:1.5px solid var(--edge);border-radius:999px;background:var(--panel);font-weight:700;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.link{min-height:44px;background:none;border:0;padding:0 .25rem;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;font-weight:700}
+input,textarea,select{font-weight:400}
+input[type=search],input[type=text],input[type=url],textarea{width:100%;min-height:48px;padding:.6rem .9rem;border:1.5px solid var(--edge);border-radius:8px;background:var(--panel)}
+.mute{color:var(--mute)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1rem;padding-bottom:1rem}
+.brand{font-weight:700;display:flex;gap:.6rem;align-items:center;min-height:44px}.bolt{width:.75rem;height:1.2rem;background:var(--accent);clip-path:polygon(60% 0,0 58%,42% 58%,30% 100%,100% 38%,56% 38%)}
+nav{white-space:nowrap}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .6rem;font-weight:700}
+h1{font-size:clamp(2rem,5vw,3.2rem);padding:2.5rem 0 .6rem}.lead{max-width:58ch;color:var(--mute)}
+section{padding-top:3rem;scroll-margin-top:1rem}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;margin-top:1.2rem}
+.steps{display:grid;gap:.7rem;list-style:decimal;padding-left:1.4rem;max-width:44ch}form{display:grid;gap:.9rem}form label{font-weight:700;display:grid;gap:.3rem}select{min-height:48px;padding:.5rem .8rem;border:1.5px solid var(--edge);border-radius:8px;background:var(--panel)}
+.wire{height:4px;background:var(--line);border-radius:4px;margin:1.4rem 0 .8rem;max-width:26rem}.wire i{display:block;height:4px;width:0;border-radius:4px;background:var(--accent)}
+.list{margin-top:2rem}.list>li{border-top:1px solid var(--line);padding:1.1rem 0}.list>li:last-child{border-bottom:1px solid var(--line)}.list p{max-width:68ch}.row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+footer{padding-top:3rem;padding-bottom:3rem;color:var(--mute)}
+@media (max-width:50rem){.cols{grid-template-columns:minmax(0,1fr);gap:2rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="brand" href="index.html"><span class="bolt" aria-hidden="true"></span>Learning Hub home</a><nav aria-label="On this page"><a href="#faith">Faith</a><a href="#reading">Reading</a></nav></header>
+<main class="wrap" id="main" tabindex="-1">
+<p class="sr" role="status" id="say"></p>
+<h1>Faith and reading</h1>
+<p class="lead">What you write here stays in this browser. It is never published on the site. The home page backup includes it.</p>
+<section id="faith" aria-labelledby="fh"><h2 id="fh">Quiet minute</h2>
+<div class="cols"><div><ol class="steps"><li>Read a short passage slowly, twice.</li><li>Notice the word or line that stays with you.</li><li>Answer it in your own words, as a prayer or a thought.</li><li>Sit with it for a minute before you move on.</li></ol>
+<div class="wire" aria-hidden="true"><i id="w"></i></div><div class="row"><button class="btn" type="button" id="tm">Start a quiet minute</button><span class="mute" id="tl"></span></div></div>
+<form id="ff"><label>Passage or prayer<input type="text" id="fp" required maxlength="160" placeholder="Book, chapter and verse, or a title"></label><label>What stood out<textarea id="fs" rows="3" required maxlength="1500"></textarea></label><label>How I will carry it today<input type="text" id="fc" maxlength="300"></label><div><button class="btn main">Save reflection</button></div></form></div>
+<h3 class="sr">Saved reflections</h3><ul class="list" id="fl"></ul></section>
+<section id="reading" aria-labelledby="rh"><h2 id="rh">Reading list</h2>
+<div class="cols"><p class="lead">Keep it short. One or two books at a time, and one idea from each that is worth remembering. Turn that idea into a question and it joins your three a day.</p>
+<form id="rf"><label>Title<input type="text" id="rt" required maxlength="160"></label><label>Author<input type="text" id="ra" maxlength="120"></label><label>Where it stands<select id="rs"><option>Reading now</option><option>Want to read</option><option>Finished</option></select></label><div><button class="btn main">Add to my list</button></div></form></div>
+<h3 class="sr">My books</h3><ul class="list" id="rl"></ul></section>
+</main>
+<footer class="wrap"><p>Saved only on this device.</p></footer>
+<script>
+(function(){'use strict';
+var $=function(i){return document.getElementById(i)};
+function get(k){try{var v=JSON.parse(localStorage.getItem('hub-'+k));return Array.isArray(v)?v:[]}catch(e){return []}}
+function set(k,v){try{localStorage.setItem('hub-'+k,JSON.stringify(v));return true}catch(e){say('This browser is not saving. Copy your words before you leave.');return false}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function say(x){$('say').textContent='';setTimeout(function(){$('say').textContent=x},60)}
+function when(n){return new Date(n).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}
+function rm(k,id,name,f){var b=el('button','link','Remove');b.type='button';b.setAttribute('aria-label','Remove '+name);b.onclick=function(){if(!confirm('Remove '+name+'?'))return;set(k,get(k).filter(function(x){return x.id!==id}));f();say(name+' removed')};return b}
+function faith(){var u=$('fl'),l=get('faith');u.textContent='';if(!l.length){u.appendChild(el('li','mute','Your reflections will gather here, newest first.'));return}
+ l.slice().reverse().forEach(function(x){var li=el('li');li.appendChild(el('strong',null,x.p));li.appendChild(el('p','mute',when(x.id)));li.appendChild(el('p',null,x.s));if(x.c)li.appendChild(el('p',null,'Carrying it today. '+x.c));li.appendChild(rm('faith',x.id,x.p,faith));u.appendChild(li)})}
+$('ff').onsubmit=function(e){e.preventDefault();var l=get('faith');l.push({id:Date.now(),p:$('fp').value.trim(),s:$('fs').value.trim(),c:$('fc').value.trim()});if(set('faith',l)){this.reset();faith();say('Reflection saved')}};
+function books(){var u=$('rl'),l=get('reading'),o=['Reading now','Want to read','Finished'];u.textContent='';if(!l.length){u.appendChild(el('li','mute','Add the book on your nightstand to begin.'));return}
+ l.slice().sort(function(a,b){return o.indexOf(a.s)-o.indexOf(b.s)}).forEach(function(x){
+  function up(f){var m=get('reading');m.forEach(function(y){if(y.id===x.id)f(y)});return set('reading',m)}
+  var li=el('li');li.appendChild(el('strong',null,x.t+(x.a?' by '+x.a:'')));
+  var r=el('div','row');r.style.margin='.6rem 0';var s=el('select');s.setAttribute('aria-label','Where '+x.t+' stands');o.forEach(function(q){var p=el('option',null,q);p.selected=q===x.s;s.appendChild(p)});s.onchange=function(){up(function(y){y.s=s.value});say('Moved to '+s.value)};r.appendChild(s);r.appendChild(rm('reading',x.id,x.t,books));li.appendChild(r);
+  var lb=el('label',null,'One idea worth keeping'),ta=el('textarea');lb.style.cssText='font-weight:700;display:grid;gap:.3rem;max-width:44rem';ta.rows=2;ta.maxLength=600;ta.value=x.i||'';ta.style.fontWeight='400';ta.oninput=function(){up(function(y){y.i=ta.value})};lb.appendChild(ta);li.appendChild(lb);
+  var b=el('button','btn','Add to my daily questions');b.type='button';b.style.marginTop='.7rem';b.onclick=function(){var v=ta.value.trim();if(!v){ta.focus();say('Write the idea first');return}var c=get('own').filter(function(y){return y.id!=='r-'+x.id});c.push({id:'r-'+x.id,q:'What idea from '+x.t+' did you want to keep?',a:v});if(set('own',c)){b.textContent='Added to your daily questions';say('Added to your daily questions')}};li.appendChild(b);u.appendChild(li)})}
+$('rf').onsubmit=function(e){e.preventDefault();var l=get('reading');l.push({id:Date.now(),t:$('rt').value.trim(),a:$('ra').value.trim(),s:$('rs').value,i:''});if(set('reading',l)){this.reset();books();say('Added to your list')}};
+var T=null;function stop(m){clearInterval(T);T=null;$('tm').textContent='Start a quiet minute';$('tl').textContent=m;$('w').style.width='0'}
+$('tm').onclick=function(){if(T){stop('');return}var s=Date.now();$('tm').textContent='Stop';$('tl').textContent='Breathe slowly.';T=setInterval(function(){var p=(Date.now()-s)/60000;$('w').style.width=Math.min(100,p*100)+'%';if(p>=1){stop('That was your minute.');say('That was your minute.')}},250)};
+faith();books();
+})();
+</script>
+</body>
+</html>
