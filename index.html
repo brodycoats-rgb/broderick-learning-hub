@@ -54,6 +54,8 @@ input[type=search],input[type=text],input[type=url],textarea{width:100%;min-heig
 .a{font-size:1.2rem;max-width:58ch;border-left:3px solid var(--accent);padding-left:1rem}
 .row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 .view{position:absolute;inset:0;background:linear-gradient(var(--soft),var(--line))}
+.ph{position:absolute;inset:-2%;background-size:cover;background-position:center;will-change:transform,opacity}.p1{background-image:url(hero-day.jpg);animation:pan1 22s ease-in-out infinite alternate!important}.p2{background-image:url(hero-river.jpg);opacity:0;animation:pan2 22s ease-in-out infinite alternate,swap 44s ease-in-out infinite!important}[data-look=lake] .p1,[data-look=lamp] .p1{background-image:url(hero-sunset.jpg)}[data-look=lake] .p2,[data-look=lamp] .p2{background-image:url(hero-night.jpg)}
+@keyframes pan1{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.28) translate(-6%,3%)}}@keyframes pan2{from{transform:scale(1.28) translate(6%,3%)}to{transform:scale(1.04) translate(-1%,0)}}@keyframes swap{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}.still .ph{animation-play-state:paused!important}
 .view video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 2.5s}.view video.on{opacity:1}
 .view::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(var(--rgb),.9) 0,rgba(var(--rgb),.8) 30%,rgba(var(--rgb),.12) 62%,rgba(var(--rgb),.25) 100%)}
 .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap}
@@ -123,7 +125,7 @@ footer.wrap{margin-top:3.5rem;padding-top:1.5rem;padding-bottom:3rem;color:var(-
  <section id="res" class="wrap sec" aria-labelledby="rh" hidden><div class="head"><h2 id="rh">Search results</h2><button class="link" id="clr" type="button">Clear search</button></div><div id="rd"></div><ul class="rows" id="rl"></ul></section>
  <div id="home">
  <section class="today" aria-labelledby="hi">
-  <div class="view" aria-hidden="true"><video id="v1" muted playsinline preload="none" tabindex="-1"></video><video id="v2" muted playsinline preload="none" tabindex="-1"></video></div>
+  <div class="view" aria-hidden="true"><i class="ph p1"></i><i class="ph p2"></i><video id="v1" muted playsinline preload="none" tabindex="-1"></video><video id="v2" muted playsinline preload="none" tabindex="-1"></video></div>
   <div class="wrap in">
    <div><p class="big"><a href="#learn">Learn it.</a><a href="#rehearse">Rehearse it.</a><a href="#use">Use it.</a></p><div class="wire" aria-hidden="true"><i id="wire"></i><b></b></div></div>
    <div class="foot"><div class="ask">
@@ -299,15 +301,16 @@ document.addEventListener('click',function(e){if(!$('disp').contains(e.target))p
 $('disp').addEventListener('focusout',function(e){if(e.relatedTarget&&!$('disp').contains(e.relatedTarget))pop(false)});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){var w=dark();hubLook();if(dark()!==w)video()});
 /* large background scene, slowed down, with long cross-fades */
-var V=[$('v1'),$('v2')],f=0,clip=0,tick=0,CL={day:['hero-day','hero-lakefront','hero-river'],night:['hero-sunset','hero-timelapse','hero-night']},play=!matchMedia('(prefers-reduced-motion: reduce)').matches;
-try{var sm=localStorage.getItem('hub-motion');if(sm)play=sm==='on'}catch(e){}
+var V=[$('v1'),$('v2')],f=0,clip=0,tick=0,CL={day:['hero-day','hero-lakefront','hero-river'],night:['hero-sunset','hero-timelapse','hero-night']},play=true;
+/* gentle motion starts by default on this page, and the button pauses all of it */
+try{play=localStorage.getItem('hub-move')!=='off'}catch(e){}
 var held=false,wait=0,N=0;
-function face(){$('mo').textContent=play&&!held?'Pause motion':'Play motion';R.classList.toggle('still',!play)}
+function face(){$('mo').textContent=play?'Pause motion':'Play motion';R.classList.toggle('still',!play)}
 /* some browsers hold a video until the first tap, so try again then */
 function go(v){v.muted=true;v.playbackRate=.7;var p=v.play();if(p&&p.then)p.then(function(){if(held){held=false;face()}},function(e){if(e&&e.name==='NotAllowedError'){held=true;face()}})}
-function put(v,name){v.poster=name==='hero-lakefront'||name==='hero-timelapse'?'':name+'.jpg';v.src=name+'.mp4';v.defaultPlaybackRate=.7;v.load()}
-function mot(){face();if(play)go(V[f]);else V.forEach(function(v){v.pause()})}
-function video(){N++;clearTimeout(wait);clip=0;tick=0;V.forEach(function(v){v.classList.remove('on');v.onplaying=null});put(V[f],CL[dark()?'night':'day'][0]);V[f].classList.add('on');mot()}
+function put(v,name){v.src=name+'.mp4';v.defaultPlaybackRate=.7;v.load()}
+function mot(){face();if(play){if(!V[f].classList.contains('on')&&!V[f].onplaying){var x=V[f];x.onplaying=function(){x.onplaying=null;if(play)x.classList.add('on')}}go(V[f])}else V.forEach(function(v){v.pause()})}
+function video(){N++;clearTimeout(wait);clip=0;tick=0;V.forEach(function(v){v.classList.remove('on');v.onplaying=null});var a=V[f],me=N;a.onplaying=function(){a.onplaying=null;if(me===N&&play)a.classList.add('on')};put(a,CL[dark()?'night':'day'][0]);mot()}
 /* move to the next scene once it is really playing, or replay this one if it will not start */
 function turn(i){if(i!==f||!play)return;var v=V[i],list=CL[dark()?'night':'day'],me=N;if(list[clip]==='hero-night'&&++tick<3){v.currentTime=0;go(v);return}tick=0;var k=(clip+1)%list.length,n=V[1-i];clearTimeout(wait);
  n.onplaying=function(){n.onplaying=null;clearTimeout(wait);if(me!==N||!play){n.pause();return}clip=k;f=1-i;n.classList.add('on');v.classList.remove('on')};
@@ -315,7 +318,7 @@ function turn(i){if(i!==f||!play)return;var v=V[i],list=CL[dark()?'night':'day']
 V.forEach(function(v,i){v.muted=true;v.onended=function(){turn(i)}});
 function wake(){if(play&&!document.hidden&&V[f].paused&&!V[f].ended)go(V[f])}
 document.addEventListener('visibilitychange',wake);addEventListener('pageshow',wake);addEventListener('focus',wake);document.addEventListener('pointerup',function(e){if(held&&e.target!==$('mo'))wake()});
-$('mo').onclick=function(){if(held&&play){go(V[f]);return}play=!play;try{localStorage.setItem('hub-motion',play?'on':'off')}catch(e){}mot()};
+$('mo').onclick=function(){play=!play;try{localStorage.setItem('hub-move',play?'on':'off')}catch(e){}mot()};
 /* markets and news */
 function news(){fetch('https://raw.githubusercontent.com/brodycoats-rgb/broderick-learning-hub/data/news.json?t='+Math.floor(Date.now()/3e5)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
  var q=$('quotes');q.textContent='';(j.markets||[]).forEach(function(m){var s=el('span');s.appendChild(el('b',null,m.name+' '));s.appendChild(document.createTextNode(Number(m.price).toLocaleString('en-US',{maximumFractionDigits:2})+' '));s.appendChild(el('span',m.change<0?'down':'up',(m.change<0?'down ':'up ')+Math.abs(m.pct).toFixed(2)+'%'));q.appendChild(s)});
