@@ -8,9 +8,9 @@
 <meta name="description" content="Executive view of the 2027 Illinois session with visual bill briefs.">
 <meta name="color-scheme" content="light dark">
 <script>(function(){var r=document.documentElement;function g(k){try{return localStorage.getItem('hub-'+k)}catch(e){return null}}
-window.hubLook=function(){var l=(g('look')||'').replace(/"/g,''),h=g('theme');if(!l)l=h==='light'?'mist':h==='dark'?'lake':'auto';r.setAttribute('data-look',l==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'lake':'mist'):l);return l};hubLook();var s=g('size');if(s)r.style.fontSize=s+'%'})();</script>
+window.hubLook=function(){var l=(g('look')||'').replace(/"/g,''),h=g('theme');if(!l)l='city';r.setAttribute('data-look',l==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'city':'clear'):l);return l};try{if(!localStorage.getItem('hub-v3')){localStorage.setItem('hub-look','city');localStorage.setItem('hub-v3','1')}}catch(e){};hubLook();var s=g('size');if(s)r.style.fontSize=s+'%'})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 [data-look=mist],:root{--bg:#EDF2F4;--panel:#F9FBFC;--ink:#1D2B36;--mute:#4B5D6B;--line:#CEDAE0;--edge:#6B7F8D;--accent:#A6491A;--soft:#DFE8EC;--focus:#1F5FA8;--up:#1C6B45;--down:#A03A30;--rgb:237,242,244;color-scheme:light}
 [data-look=sage]{--bg:#EDF1E8;--panel:#F9FAF5;--ink:#25302A;--mute:#4F5E4E;--line:#D0DAC8;--edge:#6C7B69;--accent:#93490F;--soft:#DEE7D6;--focus:#2B5F8C;--up:#23683F;--down:#9C3B2E;--rgb:237,241,232;color-scheme:light}
@@ -153,6 +153,15 @@ footer{padding:3rem 0}
 @media (max-width:56rem){.exec{grid-template-columns:repeat(2,minmax(0,1fr))}.exec>div:nth-child(3){border-left:0;padding-left:0}.exec>div:nth-child(n+3){border-top:1px solid var(--line)}.duo,.cols,.take{grid-template-columns:minmax(0,1fr);gap:1.6rem}.duo>div+div{margin-top:1rem}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts>div:nth-child(odd){border-left:0;padding-left:0}.facts>div:nth-child(n+3){border-top:1px solid var(--line)}
 .cmp thead{display:none}.cmp tr{display:grid;padding:1rem 0;gap:.5rem;border-bottom:1px solid var(--line)}.cmp th,.cmp td{border:0;padding:0}.cmp tbody th{font-size:1.2rem;color:var(--ink);width:auto}.cmp td::before{content:attr(data-l) ". ";font-weight:700}}
 @media (max-width:44rem){.bill>summary>b{white-space:nowrap}.bill>summary em{text-align:right}.flt{grid-template-columns:1fr 1fr}.flt label:first-child{grid-column:1/-1}.bill>summary{grid-template-columns:minmax(0,1fr) auto}.bill>summary .tt{grid-column:1/-1;grid-row:2}.brief{padding:1.2rem 1.1rem}.bar{grid-template-columns:minmax(0,1fr) auto;gap:.1rem .8rem;padding:.35rem 0}.bar .bt{grid-column:1/-1;grid-row:2}.flow{flex-direction:column;gap:1.6rem}.flow li{flex:none}.flow li+li::before{left:50%;top:-1.05rem;transform:translateX(-50%) rotate(135deg)}.path ol{grid-template-columns:minmax(0,1fr);gap:0}.path li{padding:0 0 .9rem 2.2rem;min-height:2.1rem}.path li::before,.path li:last-child::before{left:8px;right:auto;top:0;bottom:0;width:4px;height:auto}.path li:last-child::before{display:none}.path li:last-child{padding-bottom:0}}
+
+[data-look=city]{--bg:#050607;--panel:#14120D;--ink:#F6F2EA;--mute:#CDC3AE;--line:#4B3E22;--edge:#94804E;--accent:#FFC94D;--soft:#2A2312;--focus:#9CC4F0;--up:#8FD6AB;--down:#F5AAA0;--rgb:5,6,7;color-scheme:dark}
+[data-look=clear]{--bg:#F6FAFD;--panel:#FFFFFF;--ink:#14263A;--mute:#3F5468;--line:#C3D2E6;--edge:#5F7791;--accent:#0B3FC4;--soft:#E2EBF7;--focus:#B4530A;--up:#1C6B45;--down:#A03A30;--rgb:246,250,253;color-scheme:light}
+:root{--disp:"Schibsted Grotesk","Avenir Next",Arial,sans-serif;--body:"Schibsted Grotesk","Avenir Next",system-ui,Arial,sans-serif;--head:var(--ink)}
+[data-look=city],[data-look=clear]{--head:var(--accent)}
+h1,h2,h3{color:var(--head);font-weight:500;letter-spacing:-.02em}
+
+h1{letter-spacing:-.035em}main>h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.02}
+[data-look=city] .btn.main,[data-look=city] .btn.go{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 </style>
 </head>
 <body>
