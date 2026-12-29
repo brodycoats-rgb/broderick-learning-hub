@@ -7,9 +7,9 @@
 <meta name="description" content="Illinois energy and utility bills for the 2027 session, new laws from 2026 and an archive.">
 <meta name="color-scheme" content="light dark">
 <script>(function(){var r=document.documentElement;function g(k){try{return localStorage.getItem('hub-'+k)}catch(e){return null}}
-window.hubLook=function(){var l=(g('look')||'').replace(/"/g,''),h=g('theme');if(!l)l=h==='light'?'mist':h==='dark'?'lake':'auto';r.setAttribute('data-look',l==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'lake':'mist'):l);return l};hubLook();var s=g('size');if(s)r.style.fontSize=s+'%'})();</script>
+window.hubLook=function(){var l=(g('look')||'').replace(/"/g,''),h=g('theme');if(!l)l='city';r.setAttribute('data-look',l==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'city':'clear'):l);return l};try{if(!localStorage.getItem('hub-v3')){localStorage.setItem('hub-look','city');localStorage.setItem('hub-v3','1')}}catch(e){};hubLook();var s=g('size');if(s)r.style.fontSize=s+'%'})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 [data-look=mist],:root{--bg:#EDF2F4;--panel:#F9FBFC;--ink:#1D2B36;--mute:#4B5D6B;--line:#CEDAE0;--edge:#6B7F8D;--accent:#A6491A;--soft:#DFE8EC;--focus:#1F5FA8;--up:#1C6B45;--down:#A03A30;--rgb:237,242,244;color-scheme:light}
 [data-look=sage]{--bg:#EDF1E8;--panel:#F9FAF5;--ink:#25302A;--mute:#4F5E4E;--line:#D0DAC8;--edge:#6C7B69;--accent:#93490F;--soft:#DEE7D6;--focus:#2B5F8C;--up:#23683F;--down:#9C3B2E;--rgb:237,241,232;color-scheme:light}
@@ -125,7 +125,16 @@ footer{padding:3rem 0}
 @media print{.chips,.ck,.top,.old{display:none!important}}
 .go{display:inline-flex;align-items:center;text-decoration:none}.two{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}.t .btn{font-weight:700}
 .empty{background:var(--soft);border-radius:10px;padding:1.4rem 1.5rem;margin-top:1.1rem;max-width:48rem}.empty p+p{margin-top:.5rem}.t td.n,.t th.n{text-align:right;font-variant-numeric:tabular-nums}.sub{font-size:1.25rem;margin-top:2rem}
-@media (max-width:56rem){.t td.n{text-align:left}.t td[data-l]::before{content:attr(data-l) " ";color:var(--mute)}}</style>
+@media (max-width:56rem){.t td.n{text-align:left}.t td[data-l]::before{content:attr(data-l) " ";color:var(--mute)}}
+[data-look=city]{--bg:#050607;--panel:#14120D;--ink:#F6F2EA;--mute:#CDC3AE;--line:#4B3E22;--edge:#94804E;--accent:#FFC94D;--soft:#2A2312;--focus:#9CC4F0;--up:#8FD6AB;--down:#F5AAA0;--rgb:5,6,7;color-scheme:dark}
+[data-look=clear]{--bg:#F6FAFD;--panel:#FFFFFF;--ink:#14263A;--mute:#3F5468;--line:#C3D2E6;--edge:#5F7791;--accent:#0B3FC4;--soft:#E2EBF7;--focus:#B4530A;--up:#1C6B45;--down:#A03A30;--rgb:246,250,253;color-scheme:light}
+:root{--disp:"Schibsted Grotesk","Avenir Next",Arial,sans-serif;--body:"Schibsted Grotesk","Avenir Next",system-ui,Arial,sans-serif;--head:var(--ink)}
+[data-look=city],[data-look=clear]{--head:var(--accent)}
+h1,h2,h3{color:var(--head);font-weight:500;letter-spacing:-.02em}
+
+h1{letter-spacing:-.035em}main>h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.02}
+[data-look=city] .btn.main,[data-look=city] .btn.go{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
