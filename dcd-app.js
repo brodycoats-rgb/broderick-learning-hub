@@ -7,6 +7,7 @@ function curDark(){var t=document.documentElement.getAttribute("data-theme");if(
 document.addEventListener("DOMContentLoaded",function(){
  var tb=$("#themebtn");if(tb){tb.addEventListener("click",function(){var n=curDark()?"light":"dark";applyTheme(n);try{localStorage.setItem(K,n)}catch(e){}})}
  var mb=$("#menubtn"),nv=$("#nav");if(mb&&nv){mb.addEventListener("click",function(){var o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)})}
+ $$(".tw").forEach(function(t){if(t.scrollWidth>t.clientWidth||t.scrollHeight>t.clientHeight){t.tabIndex=0;t.setAttribute("role","region");t.setAttribute("aria-label","Scrollable table")}});
  // countdowns
  $$("[data-date]").forEach(function(el){var d=new Date(el.getAttribute("data-date")+"T12:00:00");var n=Math.round((d-new Date())/864e5);var t=n>1?"in "+n+" days":n===1?"tomorrow":n===0?"today":Math.abs(n)+(Math.abs(n)===1?" day ago":" days ago");el.textContent=t});
  // sortable tables
