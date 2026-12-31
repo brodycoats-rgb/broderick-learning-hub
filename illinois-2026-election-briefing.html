@@ -182,6 +182,8 @@ details.fold[open]{padding-bottom:18px}
 .mcard p{margin:6px 0 0;font-size:13.5px}
 .lane-tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;margin-top:6px;color:#fff}
 .chal{display:inline-block;font-size:10.5px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--warnbg);color:var(--warnink);border:1px solid var(--warnline);margin-left:4px}
+.chal.b1{background:var(--okbg);color:var(--okink);border-color:var(--okline)}.chal.b3{background:transparent;color:inherit;border-color:currentColor;opacity:.8}
+#mayorCards .chal{margin:3px 0 2px;display:table}
 .donut{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;margin:0 auto}
 .donut div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-weight:800;font-size:28px;color:var(--navy)}
 .trend{font-weight:800;font-size:18px}.up{color:#16a34a}.down{color:#dc2626}.flat{color:#f59e0b}
@@ -217,6 +219,8 @@ details.fold[open]{padding-bottom:18px}
 footer{padding:30px 20px 70px;color:var(--muted);font-size:13px}
 ul.src li,.log li{margin:4px 0}
 @media print{nav,#ov,.homebtn{display:none}body{background:#fff}}
+
+@media (max-width:700px){#tDown,#mPolls,#mBoard,#tSpeaker{display:block;min-width:0}#tDown tbody,#tDown tr,#tDown td,#mPolls tbody,#mPolls tr,#mPolls td,#mBoard tbody,#mBoard tr,#mBoard td,#tSpeaker tbody,#tSpeaker tr,#tSpeaker td{display:block;width:auto}#tDown tr:first-child,#mPolls tr:first-child,#mBoard tr:first-child,#tSpeaker tr:first-child{display:none}#tDown tr,#mPolls tr,#mBoard tr,#tSpeaker tr{padding:10px 0;border-bottom:1px solid var(--line,#d5dbe6)}#tDown td,#mPolls td,#mBoard td,#tSpeaker td{border:0;padding:2px 0}#tDown td:first-child,#mPolls td:first-child,#mBoard td:first-child,#tSpeaker td:first-child{font-weight:700;font-size:16px}#tDown td:nth-child(2)::before{content:'Mayor now. ';font-weight:700}#tDown td:nth-child(3)::before{content:'Challengers. ';font-weight:700}#tDown td:nth-child(4)::before{content:'Service. ';font-weight:700}#mBoard td:nth-child(2){float:right;margin-top:-26px}}
 </style>
 <script src="theme.js"></script>
 </head>
@@ -225,11 +229,11 @@ ul.src li,.log li{margin:4px 0}
 <header class="hero"><div class="wrap">
   <a class="homebtn" href="./">&larr; Learning Hub home</a>
   <h1>Illinois 2026 Election Briefing</h1>
-  <p>What the Nov 3 election decided, what happens next in Springfield, the energy issues on the table, the Chicago mayor's race and the road to 2028. Click any underlined name for background.</p>
+  <p>What the Nov 3 election decided, what happens next in Springfield, the energy issues on the table, the mayor races in Chicago and downstate, and the road to 2028. Click any underlined name for background.</p>
   <div class="pills">
-    <span class="pill">Updated <b id="asof">Nov 25, 2026</b></span>
-    <span class="pill">Results official <b>Dec 4</b></span>
-    <span class="pill">Veto session resumes <b>Dec 1 to 3</b></span>
+    <span class="pill">Updated <b id="asof">Dec 31, 2026</b></span>
+    <span class="pill">Results certified <b>Dec 4</b></span>
+    <span class="pill">Chicago votes <b>Feb 23</b></span>
     <span class="pill">New General Assembly <b>Jan 13</b></span>
   </div>
 </div></header>
@@ -239,34 +243,35 @@ ul.src li,.log li{margin:4px 0}
   <a href="#next"><span class="n">2</span>What happens next</a>
   <a href="#leadership"><span class="n">3</span>Leadership</a>
   <a href="#issues"><span class="n">4</span>Energy and issues</a>
-  <a href="#chicago"><span class="n">5</span>Chicago mayor</a>
+  <a href="#chicago"><span class="n">5</span>Mayor races</a>
   <a href="#y2028"><span class="n">6</span>2028</a>
   <a href="#reference"><span class="n">7</span>Reference</a>
 </div></nav>
 
 <main class="wrap">
 
-<div class="upd"><b class="h">What changed in this update, Nov 25</b>
+<div class="upd"><b class="h">What changed in this update, Dec 31</b>
   <ul>
-    <li><b>Seat counts corrected.</b> Rep. Jeff Keicher held the 70th House and Sen. Dave Syverson held the 35th Senate once late mail ballots were counted. Democrats flipped 11 seats, not 13, so the new chambers are 84 to 34 in the House and 45 to 14 in the Senate.</li>
-    <li><b>Latest AP counts</b> for governor, U.S. Senate and Congress.</li>
-    <li><b>New section, What happens next,</b> with the veto session, leadership votes, key dates and the Ameren to-do list.</li>
-    <li><b>Refreshed</b> the Speaker race, Ameren's supply price, the data center bill, the Chicago mayor field, money, polls and budget fight, and post-midterm 2028 polling.</li>
-    <li><b>New Congress card.</b> The affordability agenda for January, the energy working group Rep. Budzinski co-leads, the Senate-passed permitting bill and what it means for Ameren. See section 1, The new Congress and affordability.</li>
-    <li><b>Removed</b> pre-election ratings, prediction markets and polls that no longer apply.</li>
+    <li><b>Chicago mayor, rebuilt.</b> The field went from 16 to 14 certified names, with some petition rulings still open. New ballot status on every card, two December polls, newer money, labor endorsements and the budget the City Council passed Dec 29.</li>
+    <li><b>New, mayor races in Ameren Illinois territory.</b> Springfield, Decatur, Champaign, Danville, Carbondale and East St. Louis. See section 5.</li>
+    <li><b>Speaker race down to four.</b> Buckner, Delgado, Hoffman and Williams.</li>
+    <li><b>Veto session results.</b> The Bears stadium bill passed. Data center rules did not, and a revised bill, HB 5849, was filed Dec 22.</li>
+    <li><b>Results are certified</b> and turnout was about 51.6 percent.</li>
+    <li><b>Federal permitting bill is now law.</b> The President signed it Dec 3.</li>
+    <li><b>Not refreshed.</b> The 2028 polls are still from November.</li>
   </ul>
 </div>
 
 <!-- ===================== 1. RESULTS ===================== -->
 <section id="results">
   <h2><span class="num" style="background:#1d4ed8">1</span>Election results</h2>
-  <p class="lead">Democrats swept every statewide office and flipped 11 Republican seats in the General Assembly, 6 in the House and 5 in the Senate, without losing any of their own. In Ameren Illinois territory they flipped the 56th Senate and the 104th and 114th House. The State Board of Elections certifies the results on Dec 4.</p>
+  <p class="lead">Democrats swept every statewide office and flipped 11 Republican seats in the General Assembly, 6 in the House and 5 in the Senate, without losing any of their own. In Ameren Illinois territory they flipped the 56th Senate and the 104th and 114th House. The State Board of Elections certified the results on Dec 4. Turnout was about 51.6 percent of registered voters, up from 51.1 percent in 2022.</p>
 
   <div id="s-results"></div>
 
   <div class="asof">
     <div><b>Governor, U.S. Senate and Congress</b>AP counts as of Nov 25, 2026, 8:57 a.m. CT for the Illinois races and about 10:05 p.m. CT for Congress. They may have changed since.</div>
-    <div><b>Row offices and the General Assembly</b>Row office vote shares are election-night counts with about 91% counted. Legislative winners are confirmed by news reports through Nov 18. Official totals come with certification on Dec 4.</div>
+    <div><b>Row offices and the General Assembly</b>Row office vote shares are election-night counts with about 91% counted. Legislative winners are confirmed by news reports through Nov 18. Results were certified Dec 4. The shares here have not been replaced with the certified totals, which are posted at <a href="https://www.elections.il.gov" target="_blank" rel="noopener">elections.il.gov</a>.</div>
   </div>
 
   <div class="grid g4">
@@ -317,7 +322,7 @@ ul.src li,.log li{margin:4px 0}
   <h3 class="sec">Other close legislative races</h3>
   <div class="card"><h3>House</h3><div class="tablewrap"><table id="tHouse"></table></div>
     <h3 style="margin-top:18px">Senate</h3><div class="tablewrap"><table id="tSenate"></table></div>
-    <p class="note">Vote shares are the election-night count at 3:23 a.m. Nov 4, except the 70th House and 35th Senate, which show the final count. Official totals come with the State Board of Elections canvass on Dec 4.</p></div>
+    <p class="note">Vote shares are the election-night count at 3:23 a.m. Nov 4, except the 70th House and 35th Senate, which show the final count. Certified totals are at elections.il.gov.</p></div>
 
   <h3 class="sec">Congress</h3>
   <div class="grid g2">
@@ -364,8 +369,8 @@ ul.src li,.log li{margin:4px 0}
     </ul>
 
     <h4>For Ameren</h4>
-    <p>The working group's ideas on grid cost allocation and data centers could land on utility bills directly, and they would overlap with the POWER Act debate in Springfield and with MISO capacity costs. Budzinski is the natural first call, since she represents Ameren customers and helped write the energy ideas. Jeffries plans to formally unveil the full legislative program in early December, ahead of the Jan 3 swearing-in, so the window to weigh in is the next few weeks.</p>
-    <div class="act"><b>Suggested follow-up</b>Ask the federal affairs team to request a staff briefing with Budzinski's office before the agenda is unveiled, and confirm Ameren's position on the permitting bill below before the House votes.</div>
+    <p>The working group's ideas on grid cost allocation and data centers could land on utility bills directly, and they would overlap with the POWER Act debate in Springfield and with MISO capacity costs. Budzinski is the natural first call, since she represents Ameren customers and helped write the energy ideas. Jeffries released a 15-point agenda on Dec 18 that sets goals for the first 100 hours, 30 days and 100 days. Budzinski and her co-lead Mike Levin split on the permitting bill but told Axios they plan to keep working together on energy costs.</p>
+    <div class="act"><b>Suggested follow-up</b>Read the 15-point agenda for its energy items, and follow what the working group releases after the new Congress is seated.</div>
     <p class="note">The For Ameren paragraph is this briefing's read, not a company position.</p>
   </div>
 
@@ -375,12 +380,12 @@ ul.src li,.log li{margin:4px 0}
   <div class="tl" id="fedTimeline"></div>
 
   <div class="grid g2 mt">
-    <div class="card" style="border-top:5px solid #7c3aed"><h3>Also before January, the permitting bill</h3>
-      <p style="margin-top:0">The outgoing Congress may pass a major energy bill before Democrats take over. The Senate passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) 62 to 33 on Nov 19. It was written by Sens. Capito, Lee, Whitehouse and Heinrich.</p><ul>
-      <li>It overhauls federal permitting for energy and infrastructure, with concurrent environmental review, more public disclosure of permits and new rules for transmission landowner notices (Holland and Knight).</li>
-      <li>It includes data center ratepayer protections. Reporting says data centers would cover the cost of their electricity and the transmission built to serve them. Confirm the text with the federal team.</li>
-      <li>Speaker Johnson plans a two-thirds suspension vote after Thanksgiving, then a regular rule if that fails. Jeffries wants more House input, and any House change sends it back to the Senate.</li>
-      <li>Senate negotiators want it attached to the Dec 11 funding bill. Unions and the clean energy industry support it, and many environmental groups are undecided or opposed.</li></ul></div>
+    <div class="card" style="border-top:5px solid #7c3aed"><h3>The permitting bill is now law</h3>
+      <p style="margin-top:0">The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) passed the Senate 62 to 33 on Nov 19 and the House 249 to 176 on Dec 1. The President signed it Dec 3.</p><ul>
+      <li>It speeds up federal environmental review and permits for energy and infrastructure, including transmission.</li>
+      <li>It includes ratepayer protections tied to data centers. A proposal to narrow an exemption from those protections was left out (DLA Piper).</li>
+      <li>46 House Democrats voted yes and 165 voted no, so the party is split on it (Constitution Partners).</li>
+      <li>The House passed a follow-up amendment on Dec 9. As of Dec 17 it was on the President's desk (Bipartisan Policy Center). Check whether it was signed.</li></ul></div>
     <div class="card" style="border-top:5px solid #0b7a4b"><h3>Who to watch</h3><ul>
       <li><b>Rep. Nikki Budzinski (IL-13).</b> Co-leads the gas and utilities working group. Represents Ameren customers.</li>
       <li><b>Rep. Sean Casten (IL-6).</b> Lead author of the Energy Bills Relief Act.</li>
@@ -394,7 +399,7 @@ ul.src li,.log li{margin:4px 0}
 <!-- ===================== 2. WHAT HAPPENS NEXT ===================== -->
 <section id="next">
   <h2><span class="num" style="background:#0f766e">2</span>What happens next</h2>
-  <p class="lead">The outgoing General Assembly has one more veto session week, then a January lame duck session before the new members are sworn in on Jan 13. Here is the calendar, what happened in week one, and the Ameren to-do list.</p>
+  <p class="lead">The veto session is over. The outgoing General Assembly has a January lame duck session left before the new members are sworn in on Jan 13. Here is the calendar, what passed, what did not, and next steps.</p>
 
   <div id="s-next"></div>
 
@@ -402,16 +407,13 @@ ul.src li,.log li{margin:4px 0}
   <div class="tl" id="timeline"></div>
 
   <div class="grid g2 mt">
-    <div class="card" style="border-top:5px solid #0f766e"><h3>Veto session, week one (Nov 17 to 19)</h3><ul>
-      <li>Lawmakers wrapped up the first week without major action (WTTW, Nov 19).</li>
-      <li>The Chicago Bears stadium bill drew most of the attention. It passed the Senate in the spring and still needs the House (Sun-Times, Nov 18).</li>
-      <li>A Senate committee held a subject matter hearing on the POWER Act data center bill on Nov 18, the same day advocates held a lobby day at the Capitol.</li>
-      <li>Sen. Bill Cunningham said data center legislation will likely wait until January (Sun-Times, Nov 18).</li></ul></div>
-    <div class="card" style="border-top:5px solid #0f766e"><h3>Veto session, week two (Dec 1 to 3)</h3><ul>
-      <li>Items to watch are data center regulation, more money for public schools and the Bears stadium (WTTW).</li>
-      <li>Anything meant for veto session must pass both chambers by Dec 3 (Axios).</li>
-      <li>House Democrats hear from Speaker candidates during this week, with the vote in January (Sun-Times).</li>
-      <li>If data center rules slip, the next windows are the January lame duck session and the new General Assembly's spring session.</li></ul></div>
+    <div class="card" style="border-top:5px solid #0f766e"><h3>What passed in the veto session</h3><ul>
+      <li>15 bills passed both chambers by the Dec 3 close (Geneseo Current).</li>
+      <li><b>Bears stadium.</b> HB 881 passed Dec 3, 38 to 18 in the Senate and 80 to 26 in the House, with one voting present. It lets larger Cook County towns set up a stadium authority (Illinois State Association of Counties).</li></ul></div>
+    <div class="card" style="border-top:5px solid #b45309"><h3>What did not pass</h3><ul>
+      <li><b>Data center rules.</b> The POWER Act stalled again. Two revised versions were discussed and neither got a vote.</li>
+      <li><b>The new version.</b> HB 5849 was filed Dec 22, and lawmakers hope to act during the January lame duck session. That is a goal, not a set schedule. <a href="dcd-hb5849.html">See the HB 5849 page</a>.</li>
+      <li><b>Chicago school funding</b> also did not pass.</li></ul></div>
   </div>
 
   <div class="card mt"><h3>Caucus leadership votes, Nov 17</h3>
@@ -426,14 +428,14 @@ ul.src li,.log li{margin:4px 0}
   <div class="grid g2 mt">
     <div class="card" style="border-top:5px solid #0b7a4b"><h3>What it means for Ameren Illinois</h3><ul>
       <li>Democrats grow their three-fifths supermajorities to 84 in the House (71 needed) and 45 in the Senate (36 needed). Leaders need even fewer Republican votes for veto overrides and for bills passed after May 31.</li>
-      <li>Data center rules are most likely to land in January or the spring session, not this month. Keep messages ready for both.</li>
+      <li>Data center rules could move in the January lame duck session. If they slip, the new General Assembly takes them up in the spring.</li>
       <li>A new Speaker means new committee chairs and possibly a new House point person on energy.</li>
       <li>Republican leaders stayed in place, so Republican energy contacts do not change.</li></ul></div>
     <div class="card" style="border-top:5px solid #0b7a4b"><h3>Next steps</h3><ul>
       <li><b>Brief the new members.</b> Sen.-elect <button class="name" data-open="geldert">Marsia Geldert-Murphey</button> (56th), Rep.-elect <button class="name" data-open="roberson">Mary Catherine Roberson</button> (104th) and Rep.-elect <button class="name" data-open="mcclellan">George McClellan</button> (114th). Schedule introductions before Jan 13.</li>
       <li><b>New constitutional officer.</b> Comptroller-elect <button class="name" data-open="croke">Margaret Croke</button> takes the open seat.</li>
       <li><b>Possible vacancy.</b> If Secretary of State Giannoulias wins the Chicago mayor race, that office opens in 2027.</li>
-      <li><b>Speaker race.</b> Map where each contender stands on data centers, energy affordability and utility issues before the January vote, starting with the two downstate names.</li></ul></div>
+      <li><b>Speaker race.</b> Map where each contender stands on data centers, energy affordability and utility issues before the January vote, including Hoffman, the one downstate candidate left.</li></ul></div>
   </div>
 </section>
 
@@ -446,7 +448,7 @@ ul.src li,.log li{margin:4px 0}
 
   <h3 class="sec">The Speaker race</h3>
   <div class="card"><div class="tablewrap"><table id="tSpeaker"></table></div>
-    <p class="note">Names reported by the Sun-Times on Nov 6 and Nov 18. No one had formally declared as of Nov 18, and more names are expected. The winner needs 60 votes.</p></div>
+    <p class="note">The field as of Dec 18, listed by last name (Chicago Tribune). All four serve on Welch's current leadership team. Jehan Gordon-Booth, Marcus Evans Jr. and Will Davis dropped out in December. The winner needs 60 votes. For campaign money, <a href="utility_giving_infographic.html#speaker">see Follow the Money</a>.</p></div>
 
   <h3 class="sec">Who holds the gavels in 2027</h3>
   <div class="card"><div class="tablewrap"><table id="tLeaders"></table></div>
@@ -477,19 +479,19 @@ ul.src li,.log li{margin:4px 0}
 
   <div id="s-issues"></div>
 
-  <div class="card" style="border-top:6px solid #7c3aed"><h3>The POWER Act, where it stands on Nov 25</h3>
+  <div class="card" style="border-top:6px solid #7c3aed"><h3>Data center rules, where they stand on Dec 31</h3>
     <div class="grid g2" style="margin-top:6px">
       <div><b>What it would do</b><ul>
         <li>Require large data centers to bring their own clean energy.</li>
         <li>Bar shifting their costs onto other customers.</li>
         <li>Require disclosure of water and electricity use, and efficient cooling.</li>
         <li>End nondisclosure agreements between data centers and local governments.</li></ul>
-        <p class="note">Senate Bill 4016 and House Bill 5513 (Yahoo News via Capitol News Illinois, Axios).</p></div>
+        <p class="note">These points describe Senate Bill 4016 and House Bill 5513, the earlier POWER Act. HB 5849 changes some of them (Yahoo News via Capitol News Illinois, Axios).</p></div>
       <div><b>Where it stands</b><ul>
         <li>It stalled in the spring session.</li>
         <li>Gov. Pritzker paused new data center tax incentives starting July 1.</li>
-        <li>A Senate committee held a subject matter hearing Nov 18.</li>
-        <li>Sen. Cunningham expects action to wait until January.</li></ul>
+        <li>It did not get a vote in the veto session that ended Dec 3.</li>
+        <li>A revised bill, HB 5849, was filed Dec 22 for the January lame duck session.</li></ul>
         <b>Who says what</b><ul>
         <li>Pritzker says new data centers should bring their own clean energy, help keep bills down and use closed-loop water.</li>
         <li>Building trades unions oppose the bill. Industry groups support its goals but want changes (Axios, Nov 16).</li>
@@ -508,40 +510,45 @@ ul.src li,.log li{margin:4px 0}
 
 <!-- ===================== 5. CHICAGO ===================== -->
 <section id="chicago">
-  <h2><span class="num" style="background:#c026d3">5</span>Chicago mayor, Feb 23, 2027</h2>
-  <p class="lead">Sixteen candidates filed. The ballot is set Dec 17 after petition challenges, the first round is Feb 23, and a runoff follows on Apr 6 if no one tops 50 percent.</p>
+  <h2><span class="num" style="background:#c026d3">5</span>Mayor races, Feb 23 and Apr 6, 2027</h2>
+  <p class="lead">Chicago has 14 names certified for Feb 23, with a few petition rulings still open, and a runoff on Apr 6 if no one tops 50 percent. Six cities in or around Ameren Illinois territory also pick a mayor this spring. <a href="#downstate">Jump to those races</a>.</p>
 
   <div id="s-chicago"></div>
 
   <div class="grid g2">
-    <div class="card" style="border-top:5px solid #c026d3"><h3>Who makes the ballot</h3><ul>
-      <li>16 candidates filed petitions by the Oct 26 deadline. Each needs 12,500 valid signatures.</li>
-      <li>12 of them face petition challenges, including Johnson, Giannoulias, Mendoza, Quigley and Pappas (NBC Chicago).</li>
-      <li>Willie Wilson's campaign challenged Johnson's petitions and estimates only about 5,000 of his signatures are valid. Johnson's campaign says he will have more than enough (Fox 32, NBC Chicago).</li>
-      <li>Candidate Bill Quinlan objected to Giannoulias, Quigley and Pappas, arguing in part that Quigley and Pappas should not be on the ballot because they also sought reelection in November.</li>
-      <li>The review of Johnson's petitions continues into December (Block Club Chicago, Nov 24). The board certifies the ballot by Dec 17.</li></ul>
-      <p class="note">Johnson is the first sitting mayor to face a petition challenge since 2007 (Block Club Chicago).</p></div>
-    <div class="card" style="border-top:5px solid #db2777"><h3>The 2027 city budget fight</h3><ul>
-      <li>Johnson proposed a 17.6 billion dollar budget on Oct 21 that revives his corporate head tax (WTTW, Sun-Times).</li>
-      <li>On Nov 2 the City Council voted 44 to 6 to put a 75 million dollar parking meter payment toward pensions, opening a new hole in his plan.</li>
-      <li>On Nov 10, 28 alderpeople told Johnson the plan does not have the votes and ruled out a property tax increase.</li>
-      <li>The Council must pass a budget by the end of December, two months before the election.</li></ul>
-      <div id="gapBars" style="margin-top:8px"></div><p class="note">Projected gaps in millions of dollars, from the city's September forecast.</p></div>
+    <div class="card" style="border-top:5px solid #c026d3"><h3>Who is on the ballot</h3><ul>
+      <li><b>14 certified.</b> The elections board certified the ballot in mid-December with six candidates still facing challenges (Sun-Times, Dec 21).</li>
+      <li><b>Johnson looks safe.</b> A hearing officer found on Dec 30 that he has 14,563 valid signatures, 2,063 more than he needs. The board takes the final vote in January, and the other side has said it may go to court (WTTW, Sun-Times).</li>
+      <li><b>Kelly looks safe.</b> A hearing officer found that he lives in Chicago and can run.</li>
+      <li><b>Carter-Walters is likely off.</b> She came up 5,061 signatures short.</li>
+      <li><b>Still open.</b> Bill Quinlan and Zoe Ma.</li>
+      <li><b>Already off.</b> John Kitover and Jessica Maronto did not file enough signatures.</li></ul>
+      <p class="note">The board was set to vote on Kelly and Carter-Walters on Dec 31. That result is not in this update. Check <a href="https://chicagoelections.gov" target="_blank" rel="noopener">chicagoelections.gov</a> before quoting.</p></div>
+    <div class="card" style="border-top:5px solid #db2777"><h3>The 2027 city budget passed</h3><ul>
+      <li>The City Council passed a 17.6 billion dollar budget 27 to 23 on Dec 29, hours before a deadline that could have shut down parts of city government.</li>
+      <li><b>Johnson lost the head tax.</b> The final plan came from a bloc that opposed his budget, and it also leaves the lease tax at 15 percent.</li>
+      <li><b>What went up.</b> Rideshare fees for airport and McCormick Place trips, the amusement tax, cigarettes, nicotine pouches, car rentals and vacant land.</li>
+      <li><b>Next.</b> As of Dec 29 Johnson had not said whether he would veto it. If he does not sign, it still takes effect (Sun-Times).</li></ul>
+      <div id="gapBars" style="margin-top:8px"></div><p class="note">Projected gaps in millions of dollars, from the city's September forecast, before the new budget.</p></div>
   </div>
 
-  <h3 class="sec">Who filed</h3>
-  <p class="sub">Click any card for background, platform and risks. Cards marked Challenged face a petition objection.</p>
+  <h3 class="sec">The Chicago candidates</h3>
+  <p class="sub">Click any card for background, platform and risks. The tag shows ballot status as of Dec 30.</p>
   <div class="grid g3" id="mayorCards"></div>
-  <p class="note">The 16 names are from the Loyola Phoenix list after filing closed. Challenge marks follow NBC Chicago, Block Club Chicago and The Hip Hop Democrat reporting.</p>
+  <p class="note">Ballot status is from WTTW (Dec 30), the Sun-Times (Dec 21) and PollCheck (Dec 29).</p>
 
   <h3 class="sec">Money and polls</h3>
   <div class="grid g2">
-    <div class="card"><h3>Cash on hand, Sept 30</h3><p class="sub">Millions of dollars, from third quarter reports (Sun-Times, Oct 16)</p><div id="mayorMoney"></div>
-      <p class="note">Johnson raised about 123 thousand dollars in the quarter and spent more than three times that. Brewer raised the most among the candidates behind Johnson, about 402 thousand. Quigley, Brewer, Quinlan, Cardenas and Wilson all had less cash than Johnson.</p></div>
-    <div class="card"><h3>Mayor Johnson's job approval</h3><p class="sub">NORC Chicago Speaks poll for the Mansueto Institute, released Oct 19</p>
-      <div class="donut" id="donut"><div>22%</div></div>
-      <p class="note" style="text-align:center">53 percent disapprove. Among likely voters, 59 percent are excited about Giannoulias, 46 percent about Mendoza and 32 percent about Johnson (Fox 32).</p></div>
+    <div class="card"><h3>Money available, Dec 16</h3><p class="sub">Millions of dollars, from Illinois Sunshine filings as compiled by PollCheck</p><div id="mayorMoney"></div>
+      <p class="note">These add gifts reported since Sept 30 and do not subtract fall spending, so real balances are likely lower. The next full reports are due in mid-January. Johnson went from 0.38 million on Sept 30 to about 0.91 million. Pappas, Carter-Walters and Ma show no mayoral committee.</p></div>
+    <div class="card"><h3>Mayor Johnson's job approval</h3><p class="sub">NORC poll for the Mansueto Institute, Nov 18 to 30</p>
+      <div class="donut" id="donut"><div>23%</div></div>
+      <p class="note" style="text-align:center">53 percent disapprove, about the same as October. Share of likely voters excited about each. Giannoulias 63, Mendoza 47, Pappas 42, Quigley 33, Johnson 32 and Wilson 32.</p></div>
   </div>
+  <div class="card mt"><h3>First choice of likely voters, two December releases</h3><p class="sub">Percent. Purple is NORC for the Mansueto Institute, Nov 18 to 30, 986 likely voters. Gold is M3 Strategies, a Republican firm, for the Chicago Policy Center, Dec 10 to 14, 413 voters.</p><div id="mayorVote"></div><p class="note">Not sure or undecided. 28.3 in NORC and 17.4 in M3. The two polls use different methods, so compare the order more than the exact numbers.</p></div>
+  <div class="card mt"><h3>Endorsements</h3><ul>
+    <li><b>Giannoulias.</b> Chicago Federation of Labor (Dec 1), its first endorsement for mayor since 2003. Also SEIU Locals 1 and 73 (Oct 20).</li>
+    <li><b>Johnson.</b> U.S. Rep. Delia Ramirez, state Rep. Lilian Jimenez and Alds. Rossana Rodriguez Sanchez and Anthony Quezada (Dec 4). Also the postal workers local and Workers United.</li></ul><p class="note">Reported by the Sun-Times and WBEZ, as compiled by PollCheck. Not a full list.</p></div>
   <div class="card mt"><h3>Polls so far</h3><div class="tablewrap"><table id="mPolls"></table></div></div>
   <div class="card mt"><h3>Momentum scoreboard</h3><p class="sub">Arrows are this briefing's read of money and polls, not a poll result</p><div class="tablewrap"><table id="mBoard"></table></div></div>
 
@@ -552,6 +559,16 @@ ul.src li,.log li{margin:4px 0}
     <div class="tablewrap" id="mayorMatrix"></div>
     <p class="note">"Not stated" means the sources reviewed did not report a position, not that the candidate has none.</p></details>
   <details class="fold"><summary>How the runoff could play out <span>Briefing scenarios, not predictions</span></summary><div id="scenarios"></div></details>
+
+  <h3 class="sec" id="downstate">Mayor races in and around Ameren Illinois territory</h3>
+  <p class="sub">All of these are on the Apr 6 ballot. Crowded races narrow first in a Feb 23 primary. The primary rules differ by city.</p>
+  <div class="card"><div class="tablewrap"><table id="tDown"></table></div>
+    <p class="note">Names are candidates who filed or announced, from local news and city releases in July through October. Objections or withdrawals since then may have changed the lists, so confirm with the county clerk or city election office. Service notes are this briefing's read. Peoria, Bloomington, Normal and Belleville are not listed because their last mayor elections were in 2025.</p></div>
+  <div class="card mt" style="border-top:5px solid #0b7a4b"><h3>Why these races matter for energy</h3><ul>
+    <li>City halls handle franchise agreements, street work permits and storm response with the utility.</li>
+    <li>Mayors and councils decide zoning for data centers, solar and battery projects inside city limits.</li>
+    <li>Cities can run municipal aggregation, which picks a power supplier for residents.</li>
+    <li>Mayors often testify or write letters on rate cases and state bills.</li></ul></div>
 </section>
 
 <!-- ===================== 6. 2028 ===================== -->
@@ -601,7 +618,7 @@ ul.src li,.log li{margin:4px 0}
 <script>
 /* ===================== DATA (edit here) ===================== */
 const DATA = {
-  asOf: '2026-11-25',
+  asOf: '2026-12-31',
 
   /* ---------- scripts, one per section ---------- */
   scripts: {
@@ -618,40 +635,40 @@ const DATA = {
     },
     congress: {
       title: 'The new Congress and affordability, in 60 seconds',
-      say: 'Democrats take the House and Senate on January 3 and say affordability comes first. The first votes are on health care, restoring the Affordable Care Act subsidies and reversing the Medicaid cuts. Energy is one of five affordability pillars, and Illinois has a front row seat. Congresswoman Nikki Budzinski, who represents Ameren customers in central Illinois, co-leads the gas and utilities working group, and Illinois members Sean Casten and Brad Schneider are behind two of the main energy proposals. Ideas in play include restoring clean energy tax credits, changing how grid costs are allocated and protecting customers from data center costs. Before any of that, the outgoing Congress may pass a big bipartisan permitting bill with transmission and data center provisions. The limit is the President\'s veto, so the biggest changes will need Republican votes.',
+      say: 'Democrats take the House and Senate on January 3 and say affordability comes first. The first votes are on health care, restoring the Affordable Care Act subsidies and reversing the Medicaid cuts. Energy is one of five affordability pillars, and Illinois has a front row seat. Congresswoman Nikki Budzinski, who represents Ameren customers in central Illinois, co-leads the gas and utilities working group, and Illinois members Sean Casten and Brad Schneider are behind two of the main energy proposals. Ideas in play include restoring clean energy tax credits, changing how grid costs are allocated and protecting customers from data center costs. The outgoing Congress already passed a big permitting law with transmission and data center provisions, and the President signed it December 3. The limit is the President\'s veto, so the biggest changes will need Republican votes.',
       points: [
         'Jan 3. New Congress sworn in. Jeffries expected to be Speaker.',
         'Budzinski (IL-13) and Levin lead the Gas and Utilities Affordability Working Group.',
-        'BAAJA permitting bill passed the Senate 62 to 33 and awaits the House before Christmas.',
+        'The BAAJA permitting law was signed Dec 3 after a 249 to 176 House vote.',
         'Without veto-proof majorities, Democrats need Republican votes for major energy changes.'
       ],
-      act: 'Ask the federal affairs team to set up a staff briefing with Budzinski\'s office before the agenda is unveiled in December.'
+      act: 'Read the 15-point House agenda from Dec 18 for its energy items.'
     },
     next: {
       title: 'What happens next, in 60 seconds',
-      say: 'The outgoing legislature has one more veto session week, Dec 1 to 3. The first week ended without major action. The Bears stadium bill got the most attention, and a Senate committee held a hearing on the POWER Act, but the Senate sponsor of the stadium bill says data center rules will likely wait until January. Results become official on Dec 4. In January the lame duck legislature can still pass bills, and on Jan 13 the new General Assembly is sworn in and elects a Speaker. Republicans kept their leaders, McCombie in the House and Curran in the Senate, and Senate Democrats kept Don Harmon as President.',
+      say: 'So the veto session\'s over. The big thing that passed was the Bears stadium bill. The big thing that didn\'t was data centers. They talked about it, they traded a couple of new versions, and it never got a vote. There\'s a new bill now, House Bill 5849, and the hope is to get it done in January before the new members come in. That\'s only a couple of weeks. Then on January 13 everybody gets sworn in and the House picks a new Speaker. After that, all eyes go to the mayor races, in Chicago first and then in our own towns in April.',
       points: [
-        'Dec 1 to 3 is the last veto session week. Bills must pass by Dec 3.',
-        'Data center rules are more likely in January or the spring session.',
-        'The new Speaker is elected Jan 13.',
-        'Three new Ameren territory members take office Jan 13.'
+        'HB 881, the Bears stadium bill, passed on Dec 3.',
+        'Data center rules did not pass. HB 5849 is the new version.',
+        'New General Assembly and Speaker vote, Jan 13.',
+        'Chicago votes Feb 23. Downstate mayors are on the ballot Apr 6.'
       ],
-      act: 'Book introductions with the three new members and pull each Speaker contender\'s energy record before the January vote.'
+      act: 'Meet the three new Ameren territory members before Jan 13, and keep an eye on HB 5849.'
     },
     speaker: {
       title: 'The Speaker race, in 60 seconds',
-      say: 'Speaker Chris Welch led House Democrats to a record majority, then lost the support of his caucus two days later. Twenty six incumbent and incoming Democrats signed a statement calling for new leadership over his handling of harassment complaints about former Rep. Harry Benton, and Welch said he will not seek another term as Speaker. Caucus chairs asked candidates to declare in November, make their case Dec 1 to 3 and vote in January. Rep. Kam Buckner says he wants the job. Other names in the mix include Eva-Dina Delgado, Marcus Evans Jr., Ann Williams, Jehan Gordon-Booth of Peoria and Jay Hoffman of Swansea. Many members want Illinois to have its first woman Speaker. The winner needs 60 votes.',
+      say: 'Speaker Welch isn\'t running again, so House Democrats need somebody new. A few people have dropped out, and it\'s down to four. Kam Buckner, Eva-Dina Delgado and Ann Williams are from Chicago, and Jay Hoffman\'s from Swansea, so he\'s the only downstate name left. All four are on Welch\'s leadership team right now. What they\'re all talking about is running the House a little differently, with more people in the room and fewer closed doors. It takes 60 votes to win, and nobody\'s said publicly that they\'ve got them yet. We should know around January 13.',
       points: [
-        'Welch stays Speaker until the new House elects a successor on Jan 13.',
-        'Gordon-Booth (Peoria) and Hoffman (Swansea) both represent Ameren territory.',
-        'Mary Beth Canty, who chairs the Women\'s Caucus, withdrew from consideration on Nov 10.',
-        'Welch says any of his current leadership team is ready to be Speaker.'
+        'Four left. Buckner, Delgado, Hoffman and Williams.',
+        'Gordon-Booth, Evans and Davis dropped out in December.',
+        'Hoffman is the only downstate candidate, and part of his district is in Ameren territory.',
+        'The winner needs 60 votes.'
       ],
-      act: 'Build a one page profile on each contender\'s record on energy, data centers and utility issues, starting with Gordon-Booth and Hoffman.'
+      act: 'Look up how each of the four has voted on energy, data centers and utility bills.'
     },
     issues: {
       title: 'Energy and issues, in 60 seconds',
-      say: 'Electricity prices are the issue voters feel. Ameren Illinois\'s supply price fell on Oct 1 from the summer peak, to about 10.4 cents for the first 800 kilowatt hours, but it is still about 24 percent above last October. The cause traces back to record capacity prices in the regional grid auction, and data centers get much of the blame for rising demand. The POWER Act would make large data centers bring their own clean energy and keep their costs off other customers. It did not move in the first veto week, and it now looks like a January or spring bill.',
+      say: 'Electricity prices are the issue voters feel. Ameren Illinois\'s supply price fell on Oct 1 from the summer peak, to about 10.4 cents for the first 800 kilowatt hours, but it is still about 24 percent above last October. The cause traces back to record capacity prices in the regional grid auction, and data centers get much of the blame for rising demand. The POWER Act would make large data centers bring their own clean energy and keep their costs off other customers. It didn\'t get a vote in the veto session. A new version, House Bill 5849, was filed December 22, and the next shot is January.',
       points: [
         'Ameren price to compare is 10.441 cents for the first 800 kWh from Oct 1 through May 31.',
         'The 2026 to 2027 MISO summer capacity price was 666.50 dollars per megawatt-day.',
@@ -661,15 +678,16 @@ const DATA = {
       act: 'Keep a one page summary of how data center load and the POWER Act would affect Ameren customers ready for January meetings.'
     },
     chicago: {
-      title: 'The mayor\'s race, in 60 seconds',
-      say: 'Sixteen candidates filed for mayor, and twelve of them face petition challenges, including Mayor Johnson. The elections board certifies the final ballot by Dec 17. Secretary of State Alexi Giannoulias is the front runner on money and in the one strong public poll, with about 25 percent of likely voters to 13.6 percent for Johnson. Johnson\'s approval is 22 percent and he had under 380 thousand dollars on Sept 30, against 19 million for Giannoulias. Johnson is also in another budget fight. Twenty eight alderpeople say his 17.6 billion dollar plan does not have the votes. With this many candidates, an April 6 runoff is likely.',
+      title: 'The mayor races, in 90 seconds',
+      say: 'Okay, let\'s start with Chicago. Sixteen people filed, and now there are 14 on the ballot, and a couple more could still come off. The one everybody was watching was Mayor Johnson, because his petitions got challenged. It looks like he\'s fine. A hearing officer says he\'s got about 2,000 more signatures than he needs, and the board votes on it in January. Alexi Giannoulias is still out front. Two new polls have him around 27 to 31 percent, with Johnson second at 16 to 21. He\'s got way more money than anybody, and he just picked up the Chicago Federation of Labor. But here\'s the thing. More than a quarter of voters still aren\'t sure, and nobody\'s close to 50. So we\'re probably looking at a runoff in April. Meanwhile the City Council passed a budget this week without the mayor\'s head tax. And don\'t forget our own towns. Springfield, Decatur, Champaign, Danville, Carbondale and East St. Louis all pick a mayor this spring, and those are the folks who call us when the lights go out.',
       points: [
-        'Ballot. 16 filed, 12 challenged, certified by Dec 17.',
-        'Polling. Giannoulias about 25 percent, Johnson 13.6 and Mendoza 9.5 as first choice of likely voters (NORC for the Mansueto Institute).',
-        'Money on Sept 30. Giannoulias 19 million, Kelly 2.5 million, Mendoza 1.7 million, Holberg 1.06 million, Johnson 0.38 million.',
-        'Budget. The Council must pass a 2027 budget by the end of December.'
+        'Ballot. 14 certified. Johnson and Kelly look safe, and Carter-Walters is likely off.',
+        'Polls. Giannoulias 27 to 31.5, Johnson 16 to 21, Mendoza 7 to 10.',
+        'Money available. Giannoulias 20.6 million, Kelly 2.9 million, Mendoza 2 million, Johnson 0.9 million.',
+        'Budget. Passed 27 to 23 on Dec 29 with no head tax.',
+        'Downstate. Six mayor races, with possible Feb 23 primaries in Danville and Carbondale.'
       ],
-      act: 'Recheck this section after Dec 17, when the final ballot is set.'
+      act: 'Check the Chicago board\'s January vote on Johnson, and confirm the final downstate lists with local clerks.'
     },
     y2028: {
       title: '2028, in 60 seconds',
@@ -721,20 +739,15 @@ const DATA = {
 
   /* ---------- what happens next ---------- */
   timeline: [
-    {t:'Dec 1 to 3',d:'Veto session, week two. Last chance for veto session bills',c:'#0f766e'},
-    {t:'Dec 4',d:'State Board of Elections makes results official',c:'#1d4ed8'},
-    {t:'Dec 17',d:'Chicago mayoral ballot certified',c:'#c026d3'},
-    {t:'End of Dec',d:'Chicago City Council must pass the 2027 budget',c:'#db2777'},
     {t:'January',d:'Lame duck session. House Democrats vote on a Speaker nominee',c:'#7c3aed'},
     {t:'Jan 13',d:'105th General Assembly sworn in. Speaker and Senate President elected',c:'#0f1b3d'},
-    {t:'Feb 23',d:'Chicago municipal election',c:'#c026d3'},
-    {t:'Apr 6',d:'Chicago runoff, if no one tops 50 percent',c:'#be185d'}
+    {t:'Feb 23',d:'Chicago election and downstate primaries where needed',c:'#c026d3'},
+    {t:'Apr 6',d:'Downstate mayor elections, and the Chicago runoff if no one tops 50 percent',c:'#be185d'}
   ],
 
   fedTimeline: [
-    {t:'Early Dec',d:'Jeffries expected to unveil the full legislative program',c:'#1d4ed8'},
-    {t:'Dec 11',d:'Federal funding deadline. Permitting bill could ride along',c:'#dc2626'},
-    {t:'Before Christmas',d:'Outgoing Congress adjourns',c:'#7c3aed'},
+    {t:'Dec 3',d:'Permitting law signed',c:'#7c3aed'},
+    {t:'Dec 18',d:'Jeffries released a 15-point agenda',c:'#1d4ed8'},
     {t:'Jan 3',d:'120th Congress sworn in. Speaker vote',c:'#0f1b3d'},
     {t:'First 100 hours',d:'ACA subsidies and Medicaid votes',c:'#0d9488'},
     {t:'First 100 days',d:'Tariffs, SNAP, Iran and the affordability package',c:'#0b7a4b'},
@@ -743,14 +756,10 @@ const DATA = {
 
   /* ---------- leadership ---------- */
   speakerField: [
-    ['Kam Buckner','Chicago','Speaker pro tempore','Says he is interested and calls himself a consensus builder. Welch ally and former mayoral candidate.'],
-    ['Eva-Dina Delgado','Chicago','Assistant majority leader and budget leader','Signed the letter calling for a new Speaker.'],
-    ['Lisa Hernandez','Cicero','Deputy majority leader and chair of the Democratic Party of Illinois','Prominent among the 26 who signed the letter. Won the party chair post with Pritzker\'s backing. Not on the Sun-Times Nov 18 list.'],
-    ['Marcus Evans Jr.','Chicago','Assistant majority leader, chair of Labor and Commerce','Contacting colleagues for support. Former NCSL president.'],
-    ['Ann Williams','Chicago','Chair of the Executive Committee and the Green Caucus','Ran for Speaker in 2021. Chairs the Illinois Green (Environmental) Caucus, per her legislative bio.'],
-    ['Jehan Gordon-Booth','Peoria','Assistant majority leader','Represents part of Ameren territory.'],
-    ['Jay Hoffman','Swansea','Assistant majority leader','Welch\'s main rival in 2021. Senior negotiator on energy and infrastructure bills. Represents part of Ameren territory.'],
-    ['Mary Beth Canty','Arlington Heights','Chair of the Women\'s Caucus','Withdrew from consideration Nov 10.']
+    ['Kam Buckner','Chicago','Speaker pro tempore','Says a change of people without a change of priorities is not reform. The only Black Caucus member left in the race.'],
+    ['Eva-Dina Delgado','Chicago','Assistant majority leader and budget leader','Wants fewer closed-door decisions and more collaboration. Signed the letter calling for a new Speaker.'],
+    ['Jay Hoffman','Swansea','Assistant majority leader','The only downstate candidate. Ran against Welch in 2021. Senior negotiator on energy and infrastructure bills. Represents part of Ameren territory.'],
+    ['Ann Williams','Chicago','Chair of the Executive Committee and the Green Caucus','Stresses collaboration across a large caucus. Ran for Speaker in 2021.']
   ],
   leaders: [
     ['House','Speaker to be elected Jan 13. Chris Welch is not seeking another term','Tony McCombie, reelected Nov 17','D 84, R 34'],
@@ -818,11 +827,11 @@ const DATA = {
      who:['Democrats blame federal policy and data center demand.','Republicans blame the climate law (CEJA) and closing fossil plants too fast.','Consumer groups want stronger protections for residential customers.'],
      watch:['The next MISO capacity auction.','Winter bills as heating demand rises.','Any ratepayer protections attached to data center rules.'],
      ang:'Utility bills are the top local complaint, so expect legislators to press utilities and suppliers on costs.'},
-    {cls:'t-purple',big:'Data centers',lab:'POWER Act likely slips to January',src:'Axios, Sun-Times, WTTW',
+    {cls:'t-purple',big:'Data centers',lab:'HB 5849 replaces the stalled POWER Act',src:'Axios, Sun-Times, WTTW',
      what:'Large AI data centers use huge amounts of electricity and water. The question is who pays for new power and grid upgrades.',
-     now:'The governor paused new incentives starting July 1. The POWER Act got a Senate subject matter hearing Nov 18, and the Senate sponsor of the stadium bill says data center rules will likely wait until January.',
+     now:'The governor paused new incentives starting July 1. The POWER Act stalled in the veto session. A revised bill, HB 5849, was filed Dec 22 for January.',
      who:['Pritzker. Data centers must bring their own clean energy and use closed-loop water.','Building trades. Oppose the bill.','Industry. Supports the goals, wants changes to specific provisions.','Advocates. Big Tech should pay its fair share.'],
-     watch:['Dec 1 to 3 veto session.','The January lame duck session.','Whether an agreed bill emerges before the new General Assembly.'],
+     watch:['The January lame duck session.','How HB 5849 changes as talks go on.','Whether an agreed bill emerges before the new General Assembly.'],
      ang:'Both parties agree on the problem. The fight is over how tough the rules are and who is at the table.'},
     {cls:'t-teal',big:'The January 2026 energy law',lab:'Storage, nuclear and planning',src:'WTTW, NPR Illinois',
      what:'The Clean and Reliable Grid Affordability Act passed in the 2025 veto session and was signed Jan 8, 2026.',
@@ -832,9 +841,9 @@ const DATA = {
      ang:'Implementation happens at the ICC, so regulatory work matters as much as bills.'},
     {cls:'t-red',big:'State and city budgets',lab:'Pressure on both Springfield and Chicago',src:'Capitol News Illinois, WTTW',
      what:'Illinois and Chicago both carry heavy pension and debt costs.',
-     now:'Capitol News Illinois reports the state\'s projected 927 million dollar surplus could turn into a 2.4 billion dollar deficit next year amid federal changes. Chicago faces an 882 million dollar gap for 2027 and a budget the Council majority says cannot pass as written.',
-     who:['Democratic leaders. Federal cuts are driving the gap.','Republicans. Spending is too high.','Chicago Council majority. No property tax increase, no head tax.'],
-     watch:['The governor\'s budget address in early 2027.','Chicago\'s December budget votes.'],
+     now:'Capitol News Illinois reports the state\'s projected 927 million dollar surplus could turn into a 2.4 billion dollar deficit next year amid federal changes. Chicago closed an 882 million dollar gap with a 17.6 billion dollar budget that passed 27 to 23 on Dec 29.',
+     who:['Democratic leaders. Federal cuts are driving the gap.','Republicans. Spending is too high.','Chicago Council majority. No head tax. More from rideshare, amusement and vacant land taxes.'],
+     watch:['The governor\'s budget address in early 2027.','Whether Mayor Johnson signs, vetoes or ignores the city budget.'],
      ang:'New fees or taxes in either budget can ripple to utility and franchise costs.'},
     {cls:'t-navy',big:'Ethics and trust',lab:'The Benton case ended a Speaker\'s tenure',src:'Capitol News Illinois, Sun-Times',
      what:'A string of cases involving Democratic legislators gave Republicans an accountability message, and then reshaped House leadership.',
@@ -847,36 +856,48 @@ const DATA = {
   /* ---------- Chicago ---------- */
   gap: [{n:'2027',v:882,c:'#db2777'},{n:'2028',v:943,c:'#be185d'},{n:'2029',v:1020,c:'#831843'}],
   mayorMoney: [
-    {n:'Giannoulias',v:19.0,c:'#7c3aed',t:'$19.0M'},{n:'Kelly',v:2.5,c:'#0d9488',t:'$2.5M'},{n:'Mendoza',v:1.7,c:'#db2777',t:'$1.7M'},{n:'Holberg',v:1.06,c:'#f59e0b',t:'$1.06M'},{n:'Johnson',v:0.379,c:'#f97316',t:'$0.38M'}
+    {n:'Giannoulias',v:20.64,c:'#7c3aed',t:'$20.6M'},{n:'Kelly',v:2.91,c:'#0d9488',t:'$2.9M'},{n:'Mendoza',v:2.04,c:'#db2777',t:'$2.0M'},{n:'Holberg',v:1.10,c:'#f59e0b',t:'$1.1M'},{n:'Johnson',v:0.906,c:'#f97316',t:'$0.91M'},{n:'Wilson',v:0.848,c:'#16a34a',t:'$0.85M'},{n:'Quigley',v:0.766,c:'#2563eb',t:'$0.77M'},{n:'Brewer',v:0.306,c:'#0d9488',t:'$0.31M'},{n:'Quinlan',v:0.229,c:'#64748b',t:'$0.23M'},{n:'Cardenas',v:0.111,c:'#64748b',t:'$0.11M'},{n:'Nee',v:0.051,c:'#64748b',t:'$0.05M'}
+  ],
+  mayorVote: [ {n:'Giannoulias',a:26.9,b:31.5},{n:'Johnson',a:16.3,b:20.9},{n:'Mendoza',a:7.1,b:10.3},{n:'Wilson',a:7.4,b:4.2},{n:'Quigley',a:4.1,b:5.9},{n:'Pappas',a:3.2,b:1.7},{n:'Kelly',a:1.4,b:3.0},{n:'Carter-Walters',a:1.6,b:2.6} ],
+  ballot: { giannoulias:['On ballot',1],mendoza:['On ballot',1],quigley:['On ballot',1],pappas:['On ballot',1],nee:['On ballot',1],wilson:['On ballot',1],brewer:['On ballot',1],cardenas:['On ballot',1],holberg:['On ballot',1],johnson:['Final vote in January',2],kelly:['Cleared by hearing officer',2],carter:['Likely off, short on signatures',3],quinlan:['Challenge pending',2],ma:['Challenge pending',2],kitover:['Off ballot',3],maronto:['Off ballot',3] },
+  downstate: [
+    ['Springfield','Misty Buscher, first elected in 2023','Bill McCarty and Gail Simpson','City-owned electric utility. Ameren gas area.'],
+    ['Decatur','Julie Moore Wolfe','David Horn, Mary Williams and Abeer Motan','Ameren electric and gas. Large industrial load.'],
+    ['Champaign','Deb Feinen','Nicholas Dale and Felix Igbinobaro (filed as of Oct 19)','Ameren electric and gas.'],
+    ['Danville','Rickey Williams Jr., in office since 2018','Doug Ahrens, Tricia Teague and Dennis Witsman filed Oct 19. Rev. Frank McCullough announced. More than four on the ballot means a Feb 23 primary.','Ameren electric and gas.'],
+    ['Carbondale','Carolin Harvey','Adam Loos, John Gardner, Patrick Noel and F.S. Harvey K. Jairus May. If all five are certified, a Feb 23 primary cuts the field to two.','Ameren electric and gas.'],
+    ['East St. Louis','Mayor is on the 2027 ballot','Candidate names not found in this review. Check the East St. Louis election board.','Ameren electric and gas.']
   ],
   mayorPolls: [
-    ['NORC Chicago Speaks for the Mansueto Institute','Released Oct 19, 2026','Chicago adults, likely voter subset','First choice of likely voters. Giannoulias 25, Johnson 13.6, Mendoza 9.5. Johnson approval 22, disapproval 53.','Best current read and the only full-field vote choice data.'],
+    ['M3 Strategies (Republican firm) for the Chicago Policy Center','Dec 10 to 14, 2026','413 voters','Giannoulias 31.5, Johnson 20.9, Mendoza 10.3, Quigley 5.9, Wilson 4.2, Kelly 3.0. Undecided 17.4.','Newest poll. Small sample and a sponsor with a point of view.'],
+    ['NORC for the Mansueto Institute','Nov 18 to 30, 2026','986 likely voters','Giannoulias 26.9, Johnson 16.3, Wilson 7.4, Mendoza 7.1, Quigley 4.1, Pappas 3.2. Not sure 28.3. Johnson approval 23, disapproval 53.','Best current read. Same pollster as October, so it shows the trend. Giannoulias up 2 and Johnson up about 3.'],
+    ['NORC Chicago Speaks for the Mansueto Institute','Released Oct 19, 2026','Chicago adults, likely voter subset','First choice of likely voters. Giannoulias 25, Johnson 13.6, Mendoza 9.5. Johnson approval 22, disapproval 53.','Baseline for the December NORC poll.'],
     ['NORC for the Mansueto Institute','Jun 15 to 23, 2026','1,194 adults, MOE 4.05','Johnson approval 23. Not excited by a second term, 58 percent.','Useful as a trend point.'],
     ['M3 Strategies (Republican-leaning)','Aug 2026','475 public employees','Johnson first among public employees at 20, then Giannoulias, Mendoza and Wilson.','Narrow sample of city workers.'],
     ['Victory Research','Sep 27 to 29, 2025','800 likely voters, MOE 3.5','Pappas 56, Johnson 23 head to head.','Old two-way test commissioned by Pappas.']
   ],
   mayorBoard: [
-    {n:'Giannoulias',dir:'up',c:'#7c3aed',sig:'19 million on hand Sept 30 after spending 5.7 million in Q3. First in the NORC poll at 25. Reelected Secretary of State Nov 3.',read:'Front runner. Faces a petition objection and the attacks that come with leading.'},
-    {n:'Johnson',dir:'down',c:'#f59e0b',sig:'Approval 22. Under 380 thousand on hand. Petition challenge under review. Budget opposed by 28 alderpeople.',read:'Weakest numbers in the field but still has the Teachers Union and a base on the South and West sides. Can make a runoff in a split field.'},
-    {n:'Mendoza',dir:'flat',c:'#db2777',sig:'1.7 million on hand. 9.5 percent first choice. 46 percent of likely voters excited.',read:'Most visible moderate alternative. Needs money to match.'},
-    {n:'Kelly',dir:'up',c:'#0d9488',sig:'2.5 million on hand, second highest. Raised about 545 thousand in Q3.',read:'Money without a public poll number yet.'},
-    {n:'Quigley',dir:'down',c:'#2563eb',sig:'Less cash than Johnson on Sept 30. Faces a petition objection.',read:'Respected but underfunded.'},
-    {n:'Brewer',dir:'up',c:'#0d9488',sig:'Raised about 402 thousand in Q3, the most among candidates behind Johnson.',read:'Gaining donors from a low base.'},
-    {n:'Wilson',dir:'flat',c:'#16a34a',sig:'Leading the challenge to Johnson\'s petitions. Drew about 9 percent in 2023.',read:'Could split older Black voters and affect who makes the runoff.'}
+    {n:'Giannoulias',dir:'up',c:'#7c3aed',sig:'First in both December polls at 27 and 31.5. About 20.6 million available. Won the Chicago Federation of Labor.',read:'Clear front runner. Still short of 50 percent, so a runoff looks likely.'},
+    {n:'Johnson',dir:'up',c:'#f59e0b',sig:'Up about 3 points to 16.3 in NORC and 20.9 in M3. Hearing officer says he has enough signatures. Lost the head tax fight. Approval 23.',read:'In better shape than in November, and second in both polls. High disapproval is still the problem in a runoff.'},
+    {n:'Mendoza',dir:'down',c:'#db2777',sig:'7.1 in NORC, down from 9.5. 10.3 in M3. About 2 million available.',read:'Known and liked, but not breaking out.'},
+    {n:'Wilson',dir:'up',c:'#16a34a',sig:'7.4 in NORC, good for third. 4.2 in M3. His side lost the first round on Johnson\'s petitions.',read:'Could pull from the same voters Johnson needs.'},
+    {n:'Kelly',dir:'flat',c:'#0d9488',sig:'About 2.9 million available, second most. 1.4 in NORC and 3.0 in M3. Residency challenge going his way.',read:'Has money but not many voters yet.'},
+    {n:'Quigley',dir:'flat',c:'#2563eb',sig:'4.1 in NORC and 5.9 in M3. About 770 thousand available.',read:'On the ballot, but behind on money.'},
+    {n:'Pappas',dir:'flat',c:'#64748b',sig:'3.2 in NORC and 1.7 in M3. 42 percent of likely voters say they are excited about her. No mayoral committee on file.',read:'Well liked, without a visible campaign behind it.'}
   ],
   mayorIssues: [
-    {t:'Budget gap',c:'#db2777',d:'882 million dollars for 2027 and rising. Johnson wants large companies to pay through a head tax. Pappas, Cardenas and Quigley stress discipline. Holberg proposes buying back the parking meters.'},
+    {t:'Budget gap',c:'#db2777',d:'The Council closed the 882 million dollar gap for 2027 without Johnson\'s head tax. The next gaps are bigger. Pappas, Cardenas and Quigley stress discipline. Holberg proposes buying back the parking meters.'},
     {t:'Public safety',c:'#2563eb',d:'Johnson points to falling homicides. Rivals say people do not feel safe. Giannoulias promises 1,000 more officers. Kelly and Carter-Walters run on law and order.'},
     {t:'Housing and affordability',c:'#0d9488',d:'Holberg wants 100,000 new units and a property tax freeze. Brewer stresses affordable housing. Johnson stresses renter protections.'},
-    {t:'City Hall competence',c:'#be185d',d:'Mendoza calls recent decisions a "blizzard of incompetence". Johnson has a strained relationship with the Council, which rewrote his last budget.'},
+    {t:'City Hall competence',c:'#be185d',d:'Mendoza calls recent decisions a "blizzard of incompetence". The Council has now passed its own budget over Johnson\'s two years in a row.'},
     {t:'Transit',c:'#7c3aed',d:'CTA safety and reliability matter to riders. Quigley points to the Red Line extension money he secured.'},
     {t:'Data centers',c:'#0f1b3d',d:'Johnson wants a pause on new data centers in the city, mirroring the state debate.'}
   ],
   scenarios: [
-    {t:'Giannoulias vs Johnson',d:'Money and business and building trades backing against the incumbent\'s union and base voters. A classic left versus center runoff.'},
+    {t:'Giannoulias vs Johnson',d:'The top two in both December polls. Giannoulias would have money and most of organized labor. Johnson would need his 2023 coalition back.'},
     {t:'Giannoulias vs another moderate',d:'If Mendoza, Kelly or Quigley consolidates the moderate lane, the incumbent could miss the runoff entirely.'},
-    {t:'The ballot decides it',d:'If petition rulings knock off major names, including Johnson, the field and the runoff math change before anyone votes.'},
-    {t:'Wild card',d:'Willie Wilson drew about 9 percent in 2023 from older Black voters. He could split Johnson\'s base.'}
+    {t:'The ballot decides it',d:'Less likely now. The big names have been cleared or are close to it, though the board\'s January vote on Johnson and any court case are still ahead.'},
+    {t:'Wild card',d:'About 28 percent of likely voters are not sure yet in the NORC poll. That is more than any one candidate has.'}
   ],
   matrix: [
     ['johnson','Prevention, youth jobs, mental health clinics','Corporate head tax, no property tax rise','Renter protections, repurpose closed schools','Pause on data centers'],
@@ -904,7 +925,7 @@ const DATA = {
     outsider:{l:'Outsider or reform',c:'#d97706'}
   },
   mayorOrder: ['johnson','giannoulias','mendoza','quigley','kelly','pappas','cardenas','brewer','holberg','wilson','carter','nee','quinlan','kitover','ma','maronto'],
-  challenged: ['johnson','giannoulias','mendoza','quigley','kelly','pappas','quinlan','nee','carter','kitover','ma','maronto'],
+
 
   /* ---------- 2028 ---------- */
   p28Tiles: [
@@ -929,6 +950,7 @@ const DATA = {
 
   /* ---------- reference ---------- */
   log: [
+    '2026-12-31  Rebuilt the mayor section with the certified Chicago ballot, December polls, money, endorsements and the passed city budget, and added six downstate mayor races. Updated the Speaker race, veto session results, HB 5849, certification, the federal permitting law and the House agenda. 2028 polls not refreshed.',
     '2026-11-25  Added The new Congress and affordability to section 1, with the first-100-days agenda, the gas and utilities working group, energy proposals, the BAAJA permitting bill, limits and Ameren follow-ups.',
     '2026-11-25  Added the 57th Senate (Sen. Christopher Belt, D KEEPS) to the Ameren territory table.',
     '2026-11-25  Expanded the caucus section to eight caucuses with leaders, focus and an energy angle for each. Added the Women\'s, Downstate, Green and Moderate caucuses.',
@@ -937,8 +959,24 @@ const DATA = {
     '2026-10-13  Edition 3. First independent general election poll, Bailey Q3 money, data center status, national forecasts.',
     '2026-10-02  Editions 1 and 2. Statewide, congressional, legislative and Chicago races, profiles, scripts and the 2028 primer.'
   ],
-  gaps: 'Row office vote shares are election-night counts and will change slightly at certification on Dec 4. Legislative winners in close races are taken from news reports (The Illinoize, Rock River Current, Capitol News Illinois, MultiState) and are not yet official. Ameren territory tags follow the GR election-night brief and were not re-checked against district maps. The Speaker field is based on names reported by the Sun-Times and will change. Caucus bloc sizes predate the election. The Chicago petition challenge list combines several outlets, and final rulings come by Dec 17. Only one public poll has measured the full Chicago field. 2028 polls disagree depending on who is named and who is surveyed. Photos load live from Wikipedia when the visitor is online, otherwise initials show.',
+  gaps: 'Governor, Senate and Congress counts are AP numbers from Nov 25, and row office shares are election-night counts. Certified totals are at elections.il.gov and were not copied in here. The Chicago board was due to vote on two challenges on Dec 31, and that result is not included. Ballot status, money and endorsements for Chicago lean on PollCheck, a secondary source, and were checked against WTTW and the Sun-Times where possible. Money figures do not subtract fall spending. Downstate candidate lists come from filing week and may have changed. Danville and Champaign lists are partial, and no East St. Louis names were found. Ameren territory tags were not re-checked against district maps. Caucus bloc sizes predate the election. 2028 polls are from November. Photos load live from Wikipedia when the visitor is online, otherwise initials show.',
   sources: [
+    ['WTTW, Johnson submitted enough valid signatures, hearing officer (Dec 30)','https://news.wttw.com/2026/12/30/brandon-johnson-submitted-enough-valid-signatures-qualify-mayoral-ballot-hearing-officer'],
+    ['Chicago Sun-Times, Johnson inches closer to ballot spot (Dec 21)','https://chicago.suntimes.com/elections/2026/12/21/mayor-brandon-johnson-ballot-spot-petition-challenge-signatures'],
+    ['PollCheck, Chicago mayoral election 2027 (Dec 29)','https://www.pollcheck.com/mayors/chicago-2027/'],
+    ['WTTW, Giannoulias leads in new University of Chicago poll (Dec 18)','https://news.wttw.com/2026/12/18/giannoulias-continues-lead-crowded-mayoral-race-johnson-shows-signs-life-new-poll'],
+    ['Chicago Sun-Times, City Council passes 2027 budget (Dec 29)','https://chicago.suntimes.com/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson'],
+    ['WAND, Decatur and Springfield candidates file (Oct 28)','https://www.wandtv.com/2026/10/28/decatur-springfield-candidates-file-mayor-council/'],
+    ['News-Gazette, Three file for Champaign mayor (Oct 19)','https://www.yahoo.com/news/politics/articles/election-27-three-file-champaign-035900863.html'],
+    ['Vermilion County First, Danville filings (Oct 19)','https://vermilioncountyfirst.com/2026/10/19/2027-municipal-election-filings-off-to-busy-start-in-danville/'],
+    ['City of Carbondale, candidate filings','https://www.explorecarbondale.com/m/newsflash/home/detail/3576'],
+    ['East St. Louis Board of Election Commissioners, running for office','https://eslelections.illinois.gov/running-for-office/'],
+    ['Chicago Tribune via Yahoo, Speaker race narrows to four (Dec 18)','https://www.yahoo.com/news/politics/articles/illinois-house-speaker-race-narrows-230900069.html'],
+    ['Illinois State Association of Counties, veto session wraps up (Dec 4)','https://www.isacoil.org/News/33278/Illinois-Veto-Session-Wraps-Up-With-Bears-Stadium-Bill-and-Competing-Data-Center-Proposals/news-detail/'],
+    ['Northern Public Radio, midterm turnout and certification (Dec 9)','https://www.northernpublicradio.org/illinois/2026-12-09/midterm-election-turnout-was-average-in-illinois'],
+    ['DLA Piper, what the new permitting law changes','https://www.dlapiper.com/en/insights/publications/2026/12/baaja-permitting-reform'],
+    ['Bipartisan Policy Center, BAAJA explainer (Dec 17)','https://bipartisanpolicy.org/explainer/explaining-the-senate-permitting-bill-the-bipartisan-american-affordability-and-jobs-act/'],
+    ['Axios, House Democrats plot energy agenda (Dec 10)','https://www.axios.com/2026/12/10/house-democrats-energy-agenda-permitting'],
     ['Associated Press election results for governor, U.S. Senate and Congress, as of Nov 25, 2026', ''],
     ['Capitol News Illinois, Republican leaders get a vote of confidence despite election losses (Nov 18)','https://capitolnewsillinois.com/news/republican-legislative-leaders-get-a-vote-of-confidence-despite-election-losses/'],
     ['Capitol News Illinois, Illinois Republicans assess damage from blue tsunami (Nov 10)','https://capitolnewsillinois.com/news/illinois-republicans-assess-damage-from-nationwide-blue-tsunami/'],
@@ -1026,22 +1064,22 @@ P('mccombie',{n:'Tony McCombie',p:'R',role:'House Republican Leader (R-Savanna)'
 P('curran',{n:'John Curran',p:'R',role:'Senate Republican Leader (R-Downers Grove)',bio:'Kept his post on Nov 17 after Sen. Chris Balkema dropped a late challenge. Will lead a 14 member caucus, down five seats. Third term as leader.',pos:['Balkema had argued that a defensive strategy is not a winning strategy.'],risk:'Smallest Senate Republican caucus in memory.'});
 
 /* ---------- Chicago mayor candidates ---------- */
-P('johnson',{n:'Brandon Johnson',p:'D',ml:'prog',role:'Mayor of Chicago, seeking a second term',bio:'Former Chicago Teachers Union organizer, elected in 2023. Launched his reelection bid Sept 13. Had 379,471 dollars on hand Sept 30. His petitions face a challenge led by Willie Wilson\'s campaign, the first against a sitting mayor since 2007.',pos:['Corporate head tax and higher taxes on the wealthy, no property tax increase.','Mental health clinics, repurposing closed schools.','Pause on new data centers.'],risk:'Approval 22 percent in the October NORC poll. His 2027 budget lacks Council votes. The petition ruling could knock him off the ballot.',line:'Frames the race as working class against corporate class.'});
-P('giannoulias',{n:'Alexi Giannoulias',p:'D',ml:'estab',role:'Secretary of State, reelected Nov 3, candidate for mayor',bio:'Secretary of State since 2023 and former state treasurer. Entered the mayor race Aug 2. Had 19 million dollars on hand Sept 30 after spending 5.7 million in the third quarter. First choice of 25 percent of likely voters in the October NORC poll.',pos:['1,000 more police officers.','More competent City Hall and modern services.','Backed by business leaders and the building trades.'],risk:'Faces a petition objection from candidate Bill Quinlan. If he wins, the Secretary of State office opens.',line:'Front runner on money and polling.'});
-P('mendoza',{n:'Susana Mendoza',p:'D',ml:'estab',role:'Illinois Comptroller, candidate for mayor',bio:'Comptroller since 2016, former state representative and city clerk. Did not seek reelection as comptroller. Had 1.7 million dollars on hand Sept 30.',pos:['Fiscal management and trust in City Hall.','Called the administration\'s decisions a "blizzard of incompetence".'],risk:'9.5 percent first choice. Needs money and a breakout moment. Faces a petition objection.',line:'Most visible moderate alternative.'});
-P('quigley',{n:'Mike Quigley',p:'D',ml:'estab',role:'U.S. Representative (IL-5), candidate for mayor',bio:'In Congress since 2009 and a former Cook County commissioner. Had less cash than Johnson on Sept 30.',pos:['Says Chicago cannot tax its way out of its crisis.','Backs a municipal charter. Points to Red Line extension money.'],risk:'Low cash. Faces an objection arguing he should not be on the ballot because he also ran for Congress in November.',line:'"Risk the job to save the city."'});
-P('kelly',{n:'John Kelly Jr.',p:'R',ml:'law',role:'Lobbyist, candidate for mayor',bio:'City Hall lobbyist from a long-time Chicago family. Had 2.5 million dollars on hand Sept 30, second most in the field.',pos:['Restore public safety.'],risk:'Conflict of interest questions tied to lobbying clients. Faces a petition objection.',line:'Law and order lane with money.'});
-P('pappas',{n:'Maria Pappas',p:'D',ml:'fiscal',role:'Cook County Treasurer, candidate for mayor',bio:'Treasurer since 1998. Filed on the last day, Oct 26. Commissioned a 2025 poll that showed her beating Johnson head to head.',pos:['Property tax reform.','Challenges Johnson\'s tax proposals.'],risk:'Faces an objection arguing she should not be on the ballot because she also ran for reelection in November.',line:'Fiscal competence and property taxes.'});
+P('johnson',{n:'Brandon Johnson',p:'D',ml:'prog',role:'Mayor of Chicago, seeking a second term',bio:'Former Chicago Teachers Union organizer, elected in 2023. Launched his reelection bid Sept 13. A hearing officer found Dec 30 that he has 2,063 more valid signatures than he needs. The elections board votes in January.',pos:['Corporate head tax and higher taxes on the wealthy, no property tax increase.','Mental health clinics, repurposing closed schools.','Pause on new data centers.'],risk:'Approval is 23 percent in the December NORC poll. The Council passed its own 2027 budget without his head tax.',line:'Frames the race as working class against corporate class.'});
+P('giannoulias',{n:'Alexi Giannoulias',p:'D',ml:'estab',role:'Secretary of State, reelected Nov 3, candidate for mayor',bio:'Secretary of State since 2023 and former state treasurer. Entered the mayor race Aug 2. About 20.6 million dollars available as of Dec 16. First choice of about 27 percent of likely voters in the December NORC poll.',pos:['1,000 more police officers.','More competent City Hall and modern services.','Backed by business leaders and the Chicago Federation of Labor.'],risk:'The petition challenge against him was overruled. Front runners draw attacks. If he wins, the Secretary of State office opens.',line:'Front runner on money and polling.'});
+P('mendoza',{n:'Susana Mendoza',p:'D',ml:'estab',role:'Illinois Comptroller, candidate for mayor',bio:'Comptroller since 2016, former state representative and city clerk. Did not seek reelection as comptroller. About 2 million dollars available as of Dec 16.',pos:['Fiscal management and trust in City Hall.','Called the administration\'s decisions a "blizzard of incompetence".'],risk:'7.1 percent first choice in NORC, down from 9.5 in October. The challenge to her petitions was withdrawn.',line:'Most visible moderate alternative.'});
+P('quigley',{n:'Mike Quigley',p:'D',ml:'estab',role:'U.S. Representative (IL-5), candidate for mayor',bio:'In Congress since 2009 and a former Cook County commissioner. Had less cash than Johnson on Sept 30.',pos:['Says Chicago cannot tax its way out of its crisis.','Backs a municipal charter. Points to Red Line extension money.'],risk:'Low cash. The challenge that he could not run for both offices was overruled.',line:'"Risk the job to save the city."'});
+P('kelly',{n:'John Kelly Jr.',p:'R',ml:'law',role:'Lobbyist, candidate for mayor',bio:'City Hall lobbyist from a long-time Chicago family. About 2.9 million dollars available as of Dec 16, second most in the field.',pos:['Restore public safety.'],risk:'Conflict of interest questions tied to lobbying clients. A hearing officer found he lives in the city and can run.',line:'Law and order lane with money.'});
+P('pappas',{n:'Maria Pappas',p:'D',ml:'fiscal',role:'Cook County Treasurer, candidate for mayor',bio:'Treasurer since 1998. Filed on the last day, Oct 26. Commissioned a 2025 poll that showed her beating Johnson head to head.',pos:['Property tax reform.','Challenges Johnson\'s tax proposals.'],risk:'The challenge that she could not run for both offices was overruled. No mayoral campaign committee on file.',line:'Fiscal competence and property taxes.'});
 P('cardenas',{n:'George Cardenas',p:'D',ml:'fiscal',role:'Cook County Board of Review Commissioner',bio:'Former 12th Ward alderman and Navy veteran.',pos:['Fiscal discipline, pensions and housing affordability.'],risk:'Low money and name recognition.',line:'Southwest Side experience.'});
 P('brewer',{n:'Matt Brewer',p:'D',ml:'outsider',role:'Former Chicago Housing Authority board chair',bio:'Attorney and South Side native. Raised about 402 thousand dollars in the third quarter, the most among candidates behind Johnson.',pos:['Affordable housing.','Investment in overlooked communities.'],risk:'Ties to a public fight with Johnson over CHA leadership cut both ways.',line:'Reform pitch with rising donor support.'});
 P('holberg',{n:'Joe Holberg',p:'D',ml:'fiscal',role:'Entrepreneur and former teacher',bio:'Former West Side math teacher who founded and sold a wealth advisory firm. Had 1.06 million dollars on hand Sept 30, including loans.',pos:['100,000 new housing units and a property tax freeze.','Buy back the parking meters.'],risk:'Low name recognition.',line:'Financial literacy and anti-poverty framing.'});
 P('wilson',{n:'Willie Wilson',p:'I',ml:'outsider',role:'Businessman and philanthropist',bio:'Fourth run for mayor. Finished fifth with about 9 percent in 2023. His campaign is leading the challenge to Johnson\'s petitions.',pos:['Jobs, contracts and schools.'],risk:'Perennial candidate who could split Johnson\'s base.',line:'Wild card in the Black vote.'});
-P('carter',{n:'Danielle Carter-Walters',p:'R',ml:'law',role:'Co-founder of Chicago Flips Red',bio:'Business owner and co-founder of a conservative grassroots group. Testified before Congress on migrant issues.',pos:['Law and order with federal help.','Opposes sanctuary policies.'],risk:'Pro-Trump brand in a heavily Democratic city. Faces a petition objection.',line:'Anti-sanctuary conservative lane.'});
-P('nee',{n:'Dr. Lisa Nee',p:'D',ml:'outsider',role:'Cardiologist',bio:'Humboldt Park cardiologist and former VA whistleblower.',pos:['Rebuild public trust in leaders.'],risk:'First-time candidate with limited resources. Faces a petition objection.',line:'The doctor as outsider.'});
-P('quinlan',{n:'William Quinlan',p:'D',ml:'outsider',role:'Attorney',bio:'Election attorney and former general counsel to Gov. Rod Blagojevich. Filed objections to Giannoulias, Quigley and Pappas.',pos:['Runs as someone who "owes no one".'],risk:'Blagojevich association.',line:'Reform pitch.'});
-P('kitover',{n:'John Kitover',p:'D',ml:'outsider',role:'Businessman',bio:'Little detail in the sources reviewed.',pos:['Not detailed.'],risk:'Faces a petition objection.',line:'Lesser-known candidate.'});
+P('carter',{n:'Danielle Carter-Walters',p:'R',ml:'law',role:'Co-founder of Chicago Flips Red',bio:'Business owner and co-founder of a conservative grassroots group. Testified before Congress on migrant issues.',pos:['Law and order with federal help.','Opposes sanctuary policies.'],risk:'Pro-Trump brand in a heavily Democratic city. Found 5,061 signatures short, so she is likely off the ballot.',line:'Anti-sanctuary conservative lane.'});
+P('nee',{n:'Dr. Lisa Nee',p:'D',ml:'outsider',role:'Cardiologist',bio:'Humboldt Park cardiologist and former VA whistleblower.',pos:['Rebuild public trust in leaders.'],risk:'First-time candidate with limited resources. The challenge to her petitions was withdrawn.',line:'The doctor as outsider.'});
+P('quinlan',{n:'William Quinlan',p:'D',ml:'outsider',role:'Attorney',bio:'Election attorney and former general counsel to Gov. Rod Blagojevich. Filed objections to Giannoulias, Quigley and Pappas.',pos:['Runs as someone who "owes no one".'],risk:'Blagojevich association. His own petitions still face a challenge.',line:'Reform pitch.'});
+P('kitover',{n:'John Kitover',p:'D',ml:'outsider',role:'Businessman',bio:'Little detail in the sources reviewed.',pos:['Not detailed.'],risk:'Removed from the ballot for not enough signatures.',line:'Off the ballot.'});
 P('ma',{n:'Zoe Ma',p:'D',ml:'outsider',role:'Real estate developer',bio:'Little detail in the sources reviewed.',pos:['Not detailed.'],risk:'Faces a petition objection.',line:'Lesser-known candidate.'});
-P('maronto',{n:'Jessica Maronto',p:'D',ml:'outsider',role:'Chicago Department of Transportation employee',bio:'Little detail in the sources reviewed.',pos:['Not detailed.'],risk:'Faces a petition objection.',line:'Lesser-known candidate.'});
+P('maronto',{n:'Jessica Maronto',p:'D',ml:'outsider',role:'Chicago Department of Transportation employee',bio:'Little detail in the sources reviewed.',pos:['Not detailed.'],risk:'Removed from the ballot for not enough signatures.',line:'Off the ballot.'});
 
 const WIKI = {pritzker:'JB_Pritzker',bailey:'Darren_Bailey',stratton:'Juliana_Stratton',giannoulias:'Alexi_Giannoulias',mendoza:'Susana_Mendoza',quigley:'Mike_Quigley',johnson:'Brandon_Johnson',welch:'Emanuel_Chris_Welch',harmon:'Don_Harmon',mccombie:'Tony_McCombie',curran:'John_Curran_(Illinois_politician)',sorensen:'Eric_Sorensen_(politician)',pappas:'Maria_Pappas',wilson:'Willie_Wilson_(businessman)',croke:'Margaret_Croke',cardenas:'George_C%C3%A1rdenas'};
 
@@ -1106,7 +1144,7 @@ const gm = Math.max(...DATA.gap.map(g=>g.v));
 $('gapBars').innerHTML = DATA.gap.map(g=>bar(g.n,g.v/gm*100,g.c,'$'+g.v.toLocaleString()+'M')).join('');
 const mm = Math.max(...DATA.mayorMoney.map(m=>m.v));
 $('mayorMoney').innerHTML = DATA.mayorMoney.map(m=>bar(m.n,m.v/mm*100,m.c,m.t)).join('');
-$('donut').style.background = 'conic-gradient(#f59e0b 0 22%, var(--track) 22% 100%)';
+$('donut').style.background = 'conic-gradient(#f59e0b 0 23%, var(--track) 23% 100%)';
 $('mPolls').innerHTML = '<tr><th>Pollster</th><th>Dates</th><th>Sample</th><th>Result</th><th>How to use it</th></tr>' + DATA.mayorPolls.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
 const arrow = {up:'&#9650;',down:'&#9660;',flat:'&#9644;'};
 $('mBoard').innerHTML = '<tr><th>Candidate</th><th>Trend</th><th>Signals</th><th>Read</th></tr>' + DATA.mayorBoard.map(b=>`<tr><td style="font-weight:700;color:${b.c}">${b.n}</td><td><span class="trend ${b.dir}">${arrow[b.dir]}</span></td><td>${esc(b.sig)}</td><td>${esc(b.read)}</td></tr>`).join('');
@@ -1120,8 +1158,8 @@ const avColor = id => { const p = PEOPLE[id]; return p.ml ? DATA.mayorLanes[p.ml
 const avatar = (id,size) => `<span class="av" data-av="${id}" style="--s:${size}px;--c:${avColor(id)}"><b>${ini(id)}</b></span>`;
 const nameBtn = id => { const p = PEOPLE[id]; return p ? `<button class="name" data-open="${id}">${esc(p.n)}</button>` : id; };
 $('mayorCards').innerHTML = DATA.mayorOrder.map(id=>{
-  const p = PEOPLE[id], L = DATA.mayorLanes[p.ml], ch = DATA.challenged.includes(id);
-  return `<div class="mcard" role="button" tabindex="0" data-open="${id}" style="border-top-color:${L.c}"><div class="top">${avatar(id,46)}<div><b>${esc(p.n)}</b>${ch?'<span class="chal">Challenged</span>':''}<div class="r">${esc(p.role)}</div></div></div><span class="lane-tag" style="background:${L.c}">${L.l}</span><p>${esc(p.line)}</p></div>`;
+  const p = PEOPLE[id], L = DATA.mayorLanes[p.ml], bs = DATA.ballot[id];
+  return `<div class="mcard" role="button" tabindex="0" data-open="${id}" style="border-top-color:${L.c}"><div class="top">${avatar(id,46)}<div><b>${esc(p.n)}</b><span class="chal b${bs[1]}">${bs[0]}</span><div class="r">${esc(p.role)}</div></div></div><span class="lane-tag" style="background:${L.c}">${L.l}</span><p>${esc(p.line)}</p></div>`;
 }).join('');
 $('mayorMatrix').innerHTML = '<table><tr><th>Candidate</th><th>Public safety</th><th>Budget and taxes</th><th>Housing</th><th>Other</th></tr>'+DATA.matrix.map(r=>`<tr><td>${nameBtn(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('')+'</table>';
 
@@ -1131,6 +1169,8 @@ const two = (rows,c1,c2,mx) => rows.map(d=>{
   const m = (v,c) => v==null ? '<div class="v">not listed</div>' : `<div style="display:flex;align-items:center;gap:6px"><div class="b" style="width:${Math.max(2,v/mx*100)}%;background:${c}"></div><span class="v">${v}%</span></div>`;
   return `<div class="pair"><div class="nm"${d.il?' style="color:#db2777"':''}>${d.n}${d.il?' (IL)':''}</div><div>${m(d.a,c1)}${m(d.b,c2)}</div></div>`;
 }).join('');
+$('mayorVote').innerHTML = two(DATA.mayorVote,'#7c3aed','#f59e0b',34);
+$('tDown').innerHTML = '<tr><th>City</th><th>Mayor now</th><th>Challengers</th><th>Utility service</th></tr>' + DATA.downstate.map(r=>`<tr><td><b>${r[0]}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
 $('demField').innerHTML = two(DATA.dem,'#2563eb','#f59e0b',20);
 $('gopField').innerHTML = two(DATA.gop,'#dc2626','#f59e0b',45);
 $('road').innerHTML = DATA.road.map(s=>`<div style="background:${s.c}"><b>${s.t}</b><span>${s.d}</span></div>`).join('');
