@@ -1,0 +1,173 @@
+{
+ "updated": "2027-01-02T20:15:47.189971+00:00",
+ "markets": [
+  {
+   "id": "^DJI",
+   "name": "Dow",
+   "price": 49520.78,
+   "change": -441.73,
+   "pct": -0.88,
+   "asof": "2026-12-31T21:30:41+00:00"
+  },
+  {
+   "id": "^GSPC",
+   "name": "S&P 500",
+   "price": 7265.61,
+   "change": -65.83,
+   "pct": -0.9,
+   "asof": "2026-12-31T21:30:26+00:00"
+  }
+ ],
+ "news": {
+  "energy": [
+   {
+    "title": "Quiz: How closely did you follow clean energy news in 2026?",
+    "link": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+    "source": "Canary Media",
+    "published": "2026-12-31T08:30:00+00:00"
+   },
+   {
+    "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-30T14:00:00+00:00"
+   },
+   {
+    "title": "RIP: The clean energy companies that bit the dust in 2026",
+    "link": "https://www.canarymedia.com/articles/clean-energy/clean-energy-companies-bankrupt-out-of-business-2026",
+    "source": "Canary Media",
+    "published": "2026-12-30T09:00:00+00:00"
+   },
+   {
+    "title": "Where the US stands on clean energy, in 10 charts",
+    "link": "https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition",
+    "source": "Canary Media",
+    "published": "2026-12-30T08:30:00+00:00"
+   },
+   {
+    "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-29T14:00:00+00:00"
+   },
+   {
+    "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+    "link": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+    "source": "Utility Dive",
+    "published": "2026-12-24T14:52:44+00:00"
+   },
+   {
+    "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+    "link": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+    "source": "Utility Dive",
+    "published": "2026-12-23T16:01:45+00:00"
+   },
+   {
+    "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+    "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+    "source": "Utility Dive",
+    "published": "2026-12-23T15:34:13+00:00"
+   }
+  ],
+  "illinois": [
+   {
+    "title": "Should dogs be allowed in restaurants? Here's what you told us",
+    "link": "https://chicago.suntimes.com/food-drink/2027/01/02/should-dogs-be-allowed-in-restaurants-heres-what-you-told-us",
+    "source": "Chicago Sun-Times",
+    "published": "2027-01-02T12:30:00+00:00"
+   },
+   {
+    "title": "Bears-Lions: What To Watch For",
+    "link": "https://chicago.suntimes.com/bears/2027/01/02/bears-lions-what-to-watch-for-amon-ra-st-brown-jared-goff-logan-jones-alim-mcneill-nfl",
+    "source": "Chicago Sun-Times",
+    "published": "2027-01-02T12:04:00+00:00"
+   },
+   {
+    "title": "Youth crush it at city budget hearings",
+    "link": "https://chicago.suntimes.com/letters-to-the-editor/2027/01/02/youth-city-budget-gender-based-violence-uic-hard-scrabble-sky-pavilion-trump-cuba-earth",
+    "source": "Chicago Sun-Times",
+    "published": "2027-01-02T12:00:00+00:00"
+   },
+   {
+    "title": "City Council and incoming school board president face criticism over deal that could cost CPS $50 million",
+    "link": "https://www.wbez.org/education/2026/12/31/city-council-and-incoming-school-board-president-face-criticism-over-deal-that-could-cost-cps-50-million",
+    "source": "WBEZ",
+    "published": "2026-12-31T22:50:42.386000+00:00"
+   },
+   {
+    "title": "The Rundown: Chicago chefs\u2019 New Year\u2019s Eve recipes",
+    "link": "https://www.wbez.org/wbez-newsletter/2026/12/31/the-rundown-chicago-chefs-new-years-eve-recipes",
+    "source": "WBEZ",
+    "published": "2026-12-31T21:45:00+00:00"
+   },
+   {
+    "title": "Residents warn Illinois has a literal hole in a plan to bury 90 million tons of CO2",
+    "link": "https://www.wbez.org/environment/2026/12/31/illinois-co2-carbon-capture-plan",
+    "source": "WBEZ",
+    "published": "2026-12-31T11:35:00+00:00"
+   },
+   {
+    "title": "How a state-funded grant program uses AI to screen for colorectal cancer",
+    "link": "https://capitolnewsillinois.com/news/how-a-state-funded-grant-program-uses-ai-to-screen-for-colorectal-cancer/",
+    "source": "Capitol News Illinois",
+    "published": "2026-12-30T13:00:03+00:00"
+   },
+   {
+    "title": "From deputy to lieutenant: Christian Mitchell set to take reins as Pritzker\u2019s No. 2",
+    "link": "https://capitolnewsillinois.com/news/from-deputy-to-lieutenant-christian-mitchell-set-to-take-reins-as-pritzkers-no-2/",
+    "source": "Capitol News Illinois",
+    "published": "2026-12-29T13:00:07+00:00"
+   }
+  ],
+  "top": [
+   {
+    "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+    "link": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2027-01-02T20:10:32+00:00"
+   },
+   {
+    "title": "Saturday Sessions: Eddie 9V plays \"Can I Sleep In Your Backyard\"",
+    "link": "https://www.cbsnews.com/video/eddie-9v-plays-can-i-sleep-in-your-backyard/",
+    "source": "CBS News",
+    "published": "2027-01-02T19:52:53+00:00"
+   },
+   {
+    "title": "8 hurt after truck explosion rocks NYC neighborhood",
+    "link": "https://www.cbsnews.com/video/8-hurt-after-truck-explosion-rocks-nyc-neighborhood/",
+    "source": "CBS News",
+    "published": "2027-01-02T19:41:07+00:00"
+   },
+   {
+    "title": "Trump says Iranian Supreme Leader Mojtaba Khamenei is dead",
+    "link": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "source": "CBS News",
+    "published": "2027-01-02T19:40:11+00:00"
+   },
+   {
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2027-01-02T19:24:44+00:00"
+   },
+   {
+    "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+    "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2027-01-02T19:14:51+00:00"
+   },
+   {
+    "title": "'Whole Earth Catalog' co-creator and tech visionary Stewart Brand dies at 88",
+    "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+    "source": "NPR",
+    "published": "2027-01-02T17:42:23+00:00"
+   },
+   {
+    "title": "Photos: See the aftermath of U.S.-Israel strikes",
+    "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+    "source": "NPR",
+    "published": "2027-01-02T15:07:59+00:00"
+   }
+  ]
+ }
+}
